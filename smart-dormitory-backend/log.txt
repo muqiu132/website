@@ -1,0 +1,1356 @@
+Apache Maven 3.6.1 (d66c9c0b3152b2e69ee9bac180bb8fcc8e6af555; 2019-04-05T03:00:29+08:00)
+Maven home: D:\maven-3.6.1\apache-maven-3.6.1\bin\..
+Java version: 1.8.0_151, vendor: Oracle Corporation, runtime: D:\java se\jre
+Default locale: zh_CN, platform encoding: GBK
+OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+[DEBUG] Created new class realm maven.api
+[DEBUG] Importing foreign packages into class realm maven.api
+[DEBUG]   Imported: javax.annotation.* < plexus.core
+[DEBUG]   Imported: javax.annotation.security.* < plexus.core
+[DEBUG]   Imported: javax.enterprise.inject.* < plexus.core
+[DEBUG]   Imported: javax.enterprise.util.* < plexus.core
+[DEBUG]   Imported: javax.inject.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.artifact < plexus.core
+[DEBUG]   Imported: org.apache.maven.classrealm < plexus.core
+[DEBUG]   Imported: org.apache.maven.cli < plexus.core
+[DEBUG]   Imported: org.apache.maven.configuration < plexus.core
+[DEBUG]   Imported: org.apache.maven.exception < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution.scope < plexus.core
+[DEBUG]   Imported: org.apache.maven.lifecycle < plexus.core
+[DEBUG]   Imported: org.apache.maven.model < plexus.core
+[DEBUG]   Imported: org.apache.maven.monitor < plexus.core
+[DEBUG]   Imported: org.apache.maven.plugin < plexus.core
+[DEBUG]   Imported: org.apache.maven.profiles < plexus.core
+[DEBUG]   Imported: org.apache.maven.project < plexus.core
+[DEBUG]   Imported: org.apache.maven.reporting < plexus.core
+[DEBUG]   Imported: org.apache.maven.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.rtinfo < plexus.core
+[DEBUG]   Imported: org.apache.maven.settings < plexus.core
+[DEBUG]   Imported: org.apache.maven.toolchain < plexus.core
+[DEBUG]   Imported: org.apache.maven.usability < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authentication < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authorization < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.events < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.observers < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.proxy < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.resource < plexus.core
+[DEBUG]   Imported: org.codehaus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.* < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.component < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.configuration < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.container < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.context < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.lifecycle < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.logging < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.personality < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.Xpp3Dom < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParser < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParserException < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlSerializer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.* < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.artifact < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.collection < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.deployment < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.graph < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.installation < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.internal.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.metadata < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.repository < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.resolution < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.spi < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.transfer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.version < plexus.core
+[DEBUG]   Imported: org.fusesource.jansi.* < plexus.core
+[DEBUG]   Imported: org.slf4j.* < plexus.core
+[DEBUG]   Imported: org.slf4j.event.* < plexus.core
+[DEBUG]   Imported: org.slf4j.helpers.* < plexus.core
+[DEBUG]   Imported: org.slf4j.spi.* < plexus.core
+[DEBUG] Populating class realm maven.api
+[INFO] Error stacktraces are turned on.
+[DEBUG] Message scheme: color
+[DEBUG] Message styles: debug info warning error success failure strong mojo project
+[DEBUG] Reading global settings from D:\maven-3.6.1\apache-maven-3.6.1\bin\..\conf\settings.xml
+[DEBUG] Reading user settings from C:\Users\赖小明\.m2\settings.xml
+[DEBUG] Reading global toolchains from D:\maven-3.6.1\apache-maven-3.6.1\bin\..\conf\toolchains.xml
+[DEBUG] Reading user toolchains from C:\Users\赖小明\.m2\toolchains.xml
+[DEBUG] Using local repository at D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo
+[DEBUG] Using manager EnhancedLocalRepositoryManager with priority 10.0 for D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo
+[INFO] Scanning for projects...
+[DEBUG] Using mirror alimaven (http://maven.aliyun.com/nexus/content/groups/public/) for central (https://repo.maven.apache.org/maven2).
+[DEBUG] Extension realms for project com.example:smart-dormitory-backend:jar:0.0.1-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] === REACTOR BUILD PLAN ================================================
+[DEBUG] Project: com.example:smart-dormitory-backend:jar:0.0.1-SNAPSHOT
+[DEBUG] Tasks:   [clean, package]
+[DEBUG] Style:   Regular
+[DEBUG] =======================================================================
+[INFO] 
+[INFO] ----------------< com.example:smart-dormitory-backend >-----------------
+[INFO] Building smart-dormitory-backend 0.0.1-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] === PROJECT BUILD PLAN ================================================
+[DEBUG] Project:       com.example:smart-dormitory-backend:0.0.1-SNAPSHOT
+[DEBUG] Dependencies (collect): [compile+runtime]
+[DEBUG] Dependencies (resolve): [compile, compile+runtime, runtime, test]
+[DEBUG] Repositories (dependencies): [alimaven (http://maven.aliyun.com/nexus/content/groups/public/, default, releases)]
+[DEBUG] Repositories (plugins)     : [alimaven (http://maven.aliyun.com/nexus/content/groups/public/, default, releases)]
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-clean-plugin:2.5:clean (default-clean)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <directory default-value="${project.build.directory}"/>
+  <excludeDefaultDirectories default-value="false">${clean.excludeDefaultDirectories}</excludeDefaultDirectories>
+  <failOnError default-value="true">${maven.clean.failOnError}</failOnError>
+  <followSymLinks default-value="false">${clean.followSymLinks}</followSymLinks>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <reportDirectory default-value="${project.reporting.outputDirectory}"/>
+  <retryOnError default-value="true">${maven.clean.retryOnError}</retryOnError>
+  <skip default-value="false">${clean.skip}</skip>
+  <testOutputDirectory default-value="${project.build.testOutputDirectory}"/>
+  <verbose>${clean.verbose}</verbose>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-resources-plugin:2.6:resources (default-resources)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <buildFilters default-value="${project.build.filters}"/>
+  <encoding default-value="${project.build.sourceEncoding}">${encoding}</encoding>
+  <escapeString>${maven.resources.escapeString}</escapeString>
+  <escapeWindowsPaths default-value="true">${maven.resources.escapeWindowsPaths}</escapeWindowsPaths>
+  <includeEmptyDirs default-value="false">${maven.resources.includeEmptyDirs}</includeEmptyDirs>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <overwrite default-value="false">${maven.resources.overwrite}</overwrite>
+  <project default-value="${project}"/>
+  <resources default-value="${project.resources}"/>
+  <session default-value="${session}"/>
+  <supportMultiLineFiltering default-value="false">${maven.resources.supportMultiLineFiltering}</supportMultiLineFiltering>
+  <useBuildFilters default-value="true"/>
+  <useDefaultDelimiters default-value="true"/>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <basedir default-value="${basedir}"/>
+  <buildDirectory default-value="${project.build.directory}"/>
+  <compilePath default-value="${project.compileClasspathElements}"/>
+  <compileSourceRoots default-value="${project.compileSourceRoots}"/>
+  <compilerId default-value="javac">${maven.compiler.compilerId}</compilerId>
+  <compilerReuseStrategy default-value="${reuseCreated}">${maven.compiler.compilerReuseStrategy}</compilerReuseStrategy>
+  <compilerVersion>${maven.compiler.compilerVersion}</compilerVersion>
+  <debug default-value="true">${maven.compiler.debug}</debug>
+  <debuglevel>${maven.compiler.debuglevel}</debuglevel>
+  <encoding default-value="${project.build.sourceEncoding}">UTF-8</encoding>
+  <executable>${maven.compiler.executable}</executable>
+  <failOnError default-value="true">${maven.compiler.failOnError}</failOnError>
+  <failOnWarning default-value="false">${maven.compiler.failOnWarning}</failOnWarning>
+  <forceJavacCompilerUse default-value="false">${maven.compiler.forceJavacCompilerUse}</forceJavacCompilerUse>
+  <fork default-value="false">${maven.compiler.fork}</fork>
+  <generatedSourcesDirectory default-value="${project.build.directory}/generated-sources/annotations"/>
+  <maxmem>${maven.compiler.maxmem}</maxmem>
+  <meminitial>${maven.compiler.meminitial}</meminitial>
+  <mojoExecution default-value="${mojoExecution}"/>
+  <optimize default-value="false">${maven.compiler.optimize}</optimize>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <parameters default-value="false">${maven.compiler.parameters}</parameters>
+  <project default-value="${project}"/>
+  <projectArtifact default-value="${project.artifact}"/>
+  <release>${maven.compiler.release}</release>
+  <session default-value="${session}"/>
+  <showDeprecation default-value="false">${maven.compiler.showDeprecation}</showDeprecation>
+  <showWarnings default-value="false">${maven.compiler.showWarnings}</showWarnings>
+  <skipMain>${maven.main.skip}</skipMain>
+  <skipMultiThreadWarning default-value="false">${maven.compiler.skipMultiThreadWarning}</skipMultiThreadWarning>
+  <source default-value="1.6">1.8</source>
+  <staleMillis default-value="0">${lastModGranularityMs}</staleMillis>
+  <target default-value="1.6">1.8</target>
+  <useIncrementalCompilation default-value="true">${maven.compiler.useIncrementalCompilation}</useIncrementalCompilation>
+  <verbose default-value="false">${maven.compiler.verbose}</verbose>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-resources-plugin:2.6:testResources (default-testResources)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <buildFilters default-value="${project.build.filters}"/>
+  <encoding default-value="${project.build.sourceEncoding}">${encoding}</encoding>
+  <escapeString>${maven.resources.escapeString}</escapeString>
+  <escapeWindowsPaths default-value="true">${maven.resources.escapeWindowsPaths}</escapeWindowsPaths>
+  <includeEmptyDirs default-value="false">${maven.resources.includeEmptyDirs}</includeEmptyDirs>
+  <outputDirectory default-value="${project.build.testOutputDirectory}"/>
+  <overwrite default-value="false">${maven.resources.overwrite}</overwrite>
+  <project default-value="${project}"/>
+  <resources default-value="${project.testResources}"/>
+  <session default-value="${session}"/>
+  <skip>${maven.test.skip}</skip>
+  <supportMultiLineFiltering default-value="false">${maven.resources.supportMultiLineFiltering}</supportMultiLineFiltering>
+  <useBuildFilters default-value="true"/>
+  <useDefaultDelimiters default-value="true"/>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-compiler-plugin:3.8.1:testCompile (default-testCompile)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <basedir default-value="${basedir}"/>
+  <buildDirectory default-value="${project.build.directory}"/>
+  <compilePath default-value="${project.compileClasspathElements}"/>
+  <compileSourceRoots default-value="${project.testCompileSourceRoots}"/>
+  <compilerId default-value="javac">${maven.compiler.compilerId}</compilerId>
+  <compilerReuseStrategy default-value="${reuseCreated}">${maven.compiler.compilerReuseStrategy}</compilerReuseStrategy>
+  <compilerVersion>${maven.compiler.compilerVersion}</compilerVersion>
+  <debug default-value="true">${maven.compiler.debug}</debug>
+  <debuglevel>${maven.compiler.debuglevel}</debuglevel>
+  <encoding default-value="${project.build.sourceEncoding}">UTF-8</encoding>
+  <executable>${maven.compiler.executable}</executable>
+  <failOnError default-value="true">${maven.compiler.failOnError}</failOnError>
+  <failOnWarning default-value="false">${maven.compiler.failOnWarning}</failOnWarning>
+  <forceJavacCompilerUse default-value="false">${maven.compiler.forceJavacCompilerUse}</forceJavacCompilerUse>
+  <fork default-value="false">${maven.compiler.fork}</fork>
+  <generatedTestSourcesDirectory default-value="${project.build.directory}/generated-test-sources/test-annotations"/>
+  <maxmem>${maven.compiler.maxmem}</maxmem>
+  <meminitial>${maven.compiler.meminitial}</meminitial>
+  <mojoExecution default-value="${mojoExecution}"/>
+  <optimize default-value="false">${maven.compiler.optimize}</optimize>
+  <outputDirectory default-value="${project.build.testOutputDirectory}"/>
+  <parameters default-value="false">${maven.compiler.parameters}</parameters>
+  <project default-value="${project}"/>
+  <release>${maven.compiler.release}</release>
+  <session default-value="${session}"/>
+  <showDeprecation default-value="false">${maven.compiler.showDeprecation}</showDeprecation>
+  <showWarnings default-value="false">${maven.compiler.showWarnings}</showWarnings>
+  <skip>${maven.test.skip}</skip>
+  <skipMultiThreadWarning default-value="false">${maven.compiler.skipMultiThreadWarning}</skipMultiThreadWarning>
+  <source default-value="1.6">1.8</source>
+  <staleMillis default-value="0">${lastModGranularityMs}</staleMillis>
+  <target default-value="1.6">1.8</target>
+  <testPath default-value="${project.testClasspathElements}"/>
+  <testRelease>${maven.compiler.testRelease}</testRelease>
+  <testSource>${maven.compiler.testSource}</testSource>
+  <testTarget>${maven.compiler.testTarget}</testTarget>
+  <useIncrementalCompilation default-value="true">${maven.compiler.useIncrementalCompilation}</useIncrementalCompilation>
+  <verbose default-value="false">${maven.compiler.verbose}</verbose>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-surefire-plugin:2.12.4:test (default-test)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <argLine>${argLine}</argLine>
+  <basedir default-value="${basedir}"/>
+  <childDelegation default-value="false">${childDelegation}</childDelegation>
+  <classesDirectory default-value="${project.build.outputDirectory}"/>
+  <debugForkedProcess>${maven.surefire.debug}</debugForkedProcess>
+  <disableXmlReport default-value="false">${disableXmlReport}</disableXmlReport>
+  <enableAssertions default-value="true">${enableAssertions}</enableAssertions>
+  <excludedGroups>${excludedGroups}</excludedGroups>
+  <failIfNoSpecifiedTests>${surefire.failIfNoSpecifiedTests}</failIfNoSpecifiedTests>
+  <failIfNoTests>${failIfNoTests}</failIfNoTests>
+  <forkMode default-value="once">${forkMode}</forkMode>
+  <forkedProcessTimeoutInSeconds>${surefire.timeout}</forkedProcessTimeoutInSeconds>
+  <groups>${groups}</groups>
+  <junitArtifactName default-value="junit:junit">${junitArtifactName}</junitArtifactName>
+  <jvm>${jvm}</jvm>
+  <localRepository default-value="${localRepository}"/>
+  <objectFactory>${objectFactory}</objectFactory>
+  <parallel>${parallel}</parallel>
+  <parallelMavenExecution default-value="${session.parallel}"/>
+  <perCoreThreadCount default-value="true">${perCoreThreadCount}</perCoreThreadCount>
+  <pluginArtifactMap>${plugin.artifactMap}</pluginArtifactMap>
+  <pluginDescriptor default-value="${plugin}"/>
+  <printSummary default-value="true">${surefire.printSummary}</printSummary>
+  <projectArtifactMap>${project.artifactMap}</projectArtifactMap>
+  <redirectTestOutputToFile default-value="false">${maven.test.redirectTestOutputToFile}</redirectTestOutputToFile>
+  <remoteRepositories default-value="${project.pluginArtifactRepositories}"/>
+  <reportFormat default-value="brief">${surefire.reportFormat}</reportFormat>
+  <reportNameSuffix default-value="">${surefire.reportNameSuffix}</reportNameSuffix>
+  <reportsDirectory default-value="${project.build.directory}/surefire-reports"/>
+  <runOrder default-value="filesystem"/>
+  <skip default-value="false">${maven.test.skip}</skip>
+  <skipExec>${maven.test.skip.exec}</skipExec>
+  <skipTests default-value="false">${skipTests}</skipTests>
+  <test>${test}</test>
+  <testClassesDirectory default-value="${project.build.testOutputDirectory}"/>
+  <testFailureIgnore default-value="false">${maven.test.failure.ignore}</testFailureIgnore>
+  <testNGArtifactName default-value="org.testng:testng">${testNGArtifactName}</testNGArtifactName>
+  <testSourceDirectory default-value="${project.build.testSourceDirectory}"/>
+  <threadCount>${threadCount}</threadCount>
+  <trimStackTrace default-value="true">${trimStackTrace}</trimStackTrace>
+  <useFile default-value="true">${surefire.useFile}</useFile>
+  <useManifestOnlyJar default-value="true">${surefire.useManifestOnlyJar}</useManifestOnlyJar>
+  <useSystemClassLoader default-value="true">${surefire.useSystemClassLoader}</useSystemClassLoader>
+  <useUnlimitedThreads default-value="false">${useUnlimitedThreads}</useUnlimitedThreads>
+  <workingDirectory>${basedir}</workingDirectory>
+  <project default-value="${project}"/>
+  <session default-value="${session}"/>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-jar-plugin:2.4:jar (default-jar)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <classesDirectory default-value="${project.build.outputDirectory}"/>
+  <defaultManifestFile default-value="${project.build.outputDirectory}/META-INF/MANIFEST.MF"/>
+  <finalName default-value="${project.build.finalName}">${jar.finalName}</finalName>
+  <forceCreation default-value="false">${jar.forceCreation}</forceCreation>
+  <outputDirectory default-value="${project.build.directory}"/>
+  <project default-value="${project}"/>
+  <session default-value="${session}"/>
+  <skipIfEmpty default-value="false">${jar.skipIfEmpty}</skipIfEmpty>
+  <useDefaultManifestFile default-value="false">${jar.useDefaultManifestFile}</useDefaultManifestFile>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.springframework.boot:spring-boot-maven-plugin:2.6.13:repackage (repackage)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <attach default-value="true"/>
+  <excludeDevtools default-value="true">${spring-boot.repackage.excludeDevtools}</excludeDevtools>
+  <excludeGroupIds default-value="">${spring-boot.excludeGroupIds}</excludeGroupIds>
+  <excludes>${spring-boot.excludes}</excludes>
+  <executable default-value="false"/>
+  <finalName default-value="${project.build.finalName}"/>
+  <includeSystemScope default-value="false"/>
+  <includes>${spring-boot.includes}</includes>
+  <layout>${spring-boot.repackage.layout}</layout>
+  <mainClass>com.example.smartdormitorybackend.SmartDormitoryBackendApplication</mainClass>
+  <outputDirectory default-value="${project.build.directory}"/>
+  <outputTimestamp default-value="${project.build.outputTimestamp}"/>
+  <project default-value="${project}"/>
+  <session default-value="${session}"/>
+  <skip default-value="false">true</skip>
+</configuration>
+[DEBUG] =======================================================================
+[DEBUG] Dependency collection stats: {ConflictMarker.analyzeTime=527100, ConflictMarker.markTime=296900, ConflictMarker.nodeCount=170, ConflictIdSorter.graphTime=323900, ConflictIdSorter.topsortTime=212800, ConflictIdSorter.conflictIdCount=76, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=3766700, ConflictResolver.conflictItemCount=134, DefaultDependencyCollector.collectTime=264712000, DefaultDependencyCollector.transformTime=6259200}
+[DEBUG] com.example:smart-dormitory-backend:jar:0.0.1-SNAPSHOT
+[DEBUG]    org.springframework.boot:spring-boot-starter-web:jar:2.6.13:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter:jar:2.6.13:compile (version managed from 2.6.13)
+[DEBUG]          org.springframework.boot:spring-boot:jar:2.6.13:compile (version managed from 2.6.13)
+[DEBUG]          org.springframework.boot:spring-boot-starter-logging:jar:2.6.13:compile (version managed from 2.6.13)
+[DEBUG]             ch.qos.logback:logback-classic:jar:1.2.11:compile (version managed from 1.2.11)
+[DEBUG]                ch.qos.logback:logback-core:jar:1.2.11:compile (version managed from 1.2.11)
+[DEBUG]             org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile (version managed from 2.17.2)
+[DEBUG]                org.apache.logging.log4j:log4j-api:jar:2.17.2:compile (version managed from 2.17.2)
+[DEBUG]             org.slf4j:jul-to-slf4j:jar:1.7.36:compile (version managed from 1.7.36)
+[DEBUG]          jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile (version managed from 1.3.5)
+[DEBUG]          org.yaml:snakeyaml:jar:1.29:compile (version managed from 1.29)
+[DEBUG]       org.springframework.boot:spring-boot-starter-json:jar:2.6.13:compile (version managed from 2.6.13)
+[DEBUG]          com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile (version managed from 2.13.4.2)
+[DEBUG]             com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile (version managed from 2.13.4)
+[DEBUG]             com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile (version managed from 2.13.4)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile (version managed from 2.13.4)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile (version managed from 2.13.4)
+[DEBUG]          com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile (version managed from 2.13.4)
+[DEBUG]       org.springframework.boot:spring-boot-starter-tomcat:jar:2.6.13:compile (version managed from 2.6.13)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.68:compile (version managed from 9.0.68)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.68:compile (version managed from 9.0.68)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.68:compile (version managed from 9.0.68)
+[DEBUG]       org.springframework:spring-web:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]          org.springframework:spring-beans:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]       org.springframework:spring-webmvc:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]          org.springframework:spring-aop:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]          org.springframework:spring-context:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]          org.springframework:spring-expression:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]    org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.2.2:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter-jdbc:jar:2.6.13:compile (version managed from 2.6.3)
+[DEBUG]          com.zaxxer:HikariCP:jar:4.0.3:compile (version managed from 4.0.3)
+[DEBUG]          org.springframework:spring-jdbc:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]             org.springframework:spring-tx:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]       org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.2.2:compile
+[DEBUG]       org.mybatis:mybatis:jar:3.5.9:compile
+[DEBUG]       org.mybatis:mybatis-spring:jar:2.0.7:compile
+[DEBUG]    com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile
+[DEBUG]       com.baomidou:mybatis-plus:jar:3.5.3:compile
+[DEBUG]          com.baomidou:mybatis-plus-extension:jar:3.5.3:compile
+[DEBUG]             com.baomidou:mybatis-plus-core:jar:3.5.3:compile
+[DEBUG]                com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile
+[DEBUG]                com.github.jsqlparser:jsqlparser:jar:4.4:compile
+[DEBUG]       org.springframework.boot:spring-boot-autoconfigure:jar:2.6.13:compile (version managed from 2.5.3)
+[DEBUG]    com.mysql:mysql-connector-j:jar:8.0.31:runtime (exclusions managed)
+[DEBUG]    org.projectlombok:lombok:jar:1.18.24:compile (optional)
+[DEBUG]    org.springframework.boot:spring-boot-starter-test:jar:2.6.13:test
+[DEBUG]       org.springframework.boot:spring-boot-test:jar:2.6.13:test (version managed from 2.6.13)
+[DEBUG]       org.springframework.boot:spring-boot-test-autoconfigure:jar:2.6.13:test (version managed from 2.6.13)
+[DEBUG]       com.jayway.jsonpath:json-path:jar:2.6.0:test (version managed from 2.6.0)
+[DEBUG]          net.minidev:json-smart:jar:2.4.8:test (version managed from 2.4.7)
+[DEBUG]             net.minidev:accessors-smart:jar:2.4.8:test
+[DEBUG]                org.ow2.asm:asm:jar:9.1:test
+[DEBUG]          org.slf4j:slf4j-api:jar:1.7.36:compile (version managed from 1.7.30)
+[DEBUG]       jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:test (version managed from 2.3.3)
+[DEBUG]          jakarta.activation:jakarta.activation-api:jar:1.2.2:test (version managed from 1.2.2)
+[DEBUG]       org.assertj:assertj-core:jar:3.21.0:test (version managed from 3.21.0)
+[DEBUG]       org.hamcrest:hamcrest:jar:2.2:test (version managed from 2.2)
+[DEBUG]       org.junit.jupiter:junit-jupiter:jar:5.8.2:test (version managed from 5.8.2)
+[DEBUG]          org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test (version managed from 5.8.2)
+[DEBUG]             org.opentest4j:opentest4j:jar:1.2.0:test
+[DEBUG]             org.junit.platform:junit-platform-commons:jar:1.8.2:test (version managed from 1.8.2)
+[DEBUG]             org.apiguardian:apiguardian-api:jar:1.1.2:test
+[DEBUG]          org.junit.jupiter:junit-jupiter-params:jar:5.8.2:test (version managed from 5.8.2)
+[DEBUG]          org.junit.jupiter:junit-jupiter-engine:jar:5.8.2:test (version managed from 5.8.2)
+[DEBUG]             org.junit.platform:junit-platform-engine:jar:1.8.2:test (version managed from 1.8.2)
+[DEBUG]       org.mockito:mockito-core:jar:4.0.0:test (version managed from 4.0.0)
+[DEBUG]          net.bytebuddy:byte-buddy:jar:1.11.22:test (version managed from 1.11.19)
+[DEBUG]          net.bytebuddy:byte-buddy-agent:jar:1.11.22:test (version managed from 1.11.19)
+[DEBUG]          org.objenesis:objenesis:jar:3.2:test
+[DEBUG]       org.mockito:mockito-junit-jupiter:jar:4.0.0:test (version managed from 4.0.0)
+[DEBUG]       org.skyscreamer:jsonassert:jar:1.5.1:test (version managed from 1.5.1)
+[DEBUG]          com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[DEBUG]       org.springframework:spring-core:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]          org.springframework:spring-jcl:jar:5.3.23:compile (version managed from 5.3.23)
+[DEBUG]       org.springframework:spring-test:jar:5.3.23:test (version managed from 5.3.23)
+[DEBUG]       org.xmlunit:xmlunit-core:jar:2.8.4:test (version managed from 2.8.4)
+[INFO] 
+[INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ smart-dormitory-backend ---
+[DEBUG] Dependency collection stats: {ConflictMarker.analyzeTime=64400, ConflictMarker.markTime=42100, ConflictMarker.nodeCount=3, ConflictIdSorter.graphTime=26000, ConflictIdSorter.topsortTime=4900, ConflictIdSorter.conflictIdCount=3, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=77800, ConflictResolver.conflictItemCount=3, DefaultDependencyCollector.collectTime=8745700, DefaultDependencyCollector.transformTime=250700}
+[DEBUG] org.apache.maven.plugins:maven-clean-plugin:jar:2.5:
+[DEBUG]    org.apache.maven:maven-plugin-api:jar:2.0.6:compile
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:3.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-clean-plugin:2.5
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-clean-plugin:2.5
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-clean-plugin:2.5
+[DEBUG]   Included: org.apache.maven.plugins:maven-clean-plugin:jar:2.5
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.0
+[DEBUG] Configuring mojo org.apache.maven.plugins:maven-clean-plugin:2.5:clean from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-clean-plugin:2.5, parent: sun.misc.Launcher$AppClassLoader@5c647e05]
+[DEBUG] Configuring mojo 'org.apache.maven.plugins:maven-clean-plugin:2.5:clean' with basic configurator -->
+[DEBUG]   (f) directory = D:\idea\smart-dormitory-backend\target
+[DEBUG]   (f) excludeDefaultDirectories = false
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) followSymLinks = false
+[DEBUG]   (f) outputDirectory = D:\idea\smart-dormitory-backend\target\classes
+[DEBUG]   (f) reportDirectory = D:\idea\smart-dormitory-backend\target\site
+[DEBUG]   (f) retryOnError = true
+[DEBUG]   (f) skip = false
+[DEBUG]   (f) testOutputDirectory = D:\idea\smart-dormitory-backend\target\test-classes
+[DEBUG] -- end configuration --
+[INFO] Deleting D:\idea\smart-dormitory-backend\target
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\test-classes\com\example\smartdormitorybackend\SmartDormitoryBackendApplicationTests.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\test-classes\com\example\smartdormitorybackend
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\test-classes\com\example
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\test-classes\com
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\test-classes
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\smart-dormitory-backend-0.0.1-SNAPSHOT.jar
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin\testCompile\default-testCompile\inputFiles.lst
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin\testCompile\default-testCompile\createdFiles.lst
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin\testCompile\default-testCompile
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin\testCompile
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin\compile\default-compile\inputFiles.lst
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin\compile\default-compile\createdFiles.lst
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin\compile\default-compile
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin\compile
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\maven-status\maven-compiler-plugin
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\maven-status
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\maven-archiver\pom.properties
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\maven-archiver
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\generated-test-sources\test-annotations
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\generated-test-sources
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\generated-sources\annotations
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\generated-sources
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\static\pom.xml
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\static\index.html
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\static
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\META-INF\MANIFEST.MF
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\META-INF
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\mapper.xml
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\SmartDormitoryBackendApplication.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\Worker.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\ViolationDevice.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\User.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\Repair.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\OperationLog.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\Feedback.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\ElectricityBill.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\Dormitory.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\DeviceLibrary.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity\AlertRecord.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\Entity
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\utils\Result.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\utils
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\service\RepairService.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\service\OperationLogService.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\service\Impl\RepairServiceImpl.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\service\Impl\OperationLogServiceImpl.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\service\Impl\DormitoryServiceImpl.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\service\Impl
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\service\DormitoryService.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\service
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\WorkerMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\ViolationDeviceMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\UserMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\RepairMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\OperationLogMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\FeedbackMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\ElectricityBillMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\DormitoryMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\DeviceLibraryMapper.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper\AlertRecordMapper.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\mapper
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\dTO\LoginDTO.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\dTO\CompleteDTO.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\dTO\AssignDTO.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\dTO\AdminLoginDTO.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\dTO
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\DormitoryApplication.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory\config.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\dormitory
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\demos\web\User.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\demos\web\PathVariableController.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\demos\web\BasicController.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\demos\web
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\demos
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\controller\ViolationDeviceController.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\controller\RepairController.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\controller\OperationLogController.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\controller\FeedbackController.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\controller\DormitoryController.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\controller\DeviceLibraryController.class
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\controller\AuthController.class
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend\controller
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example\smartdormitorybackend
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com\example
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes\com
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\application.yml
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\application.properties
+[INFO] Deleting file D:\idea\smart-dormitory-backend\target\classes\application-prod.yml
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target\classes
+[INFO] Deleting directory D:\idea\smart-dormitory-backend\target
+[DEBUG] Skipping non-existing directory D:\idea\smart-dormitory-backend\target\classes
+[DEBUG] Skipping non-existing directory D:\idea\smart-dormitory-backend\target\test-classes
+[DEBUG] Skipping non-existing directory D:\idea\smart-dormitory-backend\target\site
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ smart-dormitory-backend ---
+[DEBUG] Using mirror alimaven (http://maven.aliyun.com/nexus/content/groups/public/) for central (http://repo1.maven.org/maven2).
+[DEBUG] Dependency collection stats: {ConflictMarker.analyzeTime=88300, ConflictMarker.markTime=26900, ConflictMarker.nodeCount=77, ConflictIdSorter.graphTime=47400, ConflictIdSorter.topsortTime=14300, ConflictIdSorter.conflictIdCount=26, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=313000, ConflictResolver.conflictItemCount=74, DefaultDependencyCollector.collectTime=53398200, DefaultDependencyCollector.transformTime=505700}
+[DEBUG] org.apache.maven.plugins:maven-resources-plugin:jar:2.6:
+[DEBUG]    org.apache.maven:maven-plugin-api:jar:2.0.6:compile
+[DEBUG]    org.apache.maven:maven-project:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-profile:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-artifact-manager:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-plugin-registry:jar:2.0.6:compile
+[DEBUG]    org.apache.maven:maven-core:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-plugin-parameter-documenter:jar:2.0.6:compile
+[DEBUG]       org.apache.maven.reporting:maven-reporting-api:jar:2.0.6:compile
+[DEBUG]          org.apache.maven.doxia:doxia-sink-api:jar:1.0-alpha-7:compile
+[DEBUG]       org.apache.maven:maven-repository-metadata:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-error-diagnostics:jar:2.0.6:compile
+[DEBUG]       commons-cli:commons-cli:jar:1.0:compile
+[DEBUG]       org.apache.maven:maven-plugin-descriptor:jar:2.0.6:compile
+[DEBUG]       org.codehaus.plexus:plexus-interactivity-api:jar:1.0-alpha-4:compile
+[DEBUG]       classworlds:classworlds:jar:1.1:compile
+[DEBUG]    org.apache.maven:maven-artifact:jar:2.0.6:compile
+[DEBUG]    org.apache.maven:maven-settings:jar:2.0.6:compile
+[DEBUG]    org.apache.maven:maven-model:jar:2.0.6:compile
+[DEBUG]    org.apache.maven:maven-monitor:jar:2.0.6:compile
+[DEBUG]    org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1:compile
+[DEBUG]       junit:junit:jar:3.8.1:compile
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:2.0.5:compile
+[DEBUG]    org.apache.maven.shared:maven-filtering:jar:1.1:compile
+[DEBUG]       org.sonatype.plexus:plexus-build-api:jar:0.0.4:compile
+[DEBUG]    org.codehaus.plexus:plexus-interpolation:jar:1.13:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-resources-plugin:2.6
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-resources-plugin:2.6
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-resources-plugin:2.6
+[DEBUG]   Included: org.apache.maven.plugins:maven-resources-plugin:jar:2.6
+[DEBUG]   Included: org.apache.maven.reporting:maven-reporting-api:jar:2.0.6
+[DEBUG]   Included: org.apache.maven.doxia:doxia-sink-api:jar:1.0-alpha-7
+[DEBUG]   Included: commons-cli:commons-cli:jar:1.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-interactivity-api:jar:1.0-alpha-4
+[DEBUG]   Included: junit:junit:jar:3.8.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:2.0.5
+[DEBUG]   Included: org.apache.maven.shared:maven-filtering:jar:1.1
+[DEBUG]   Included: org.sonatype.plexus:plexus-build-api:jar:0.0.4
+[DEBUG]   Included: org.codehaus.plexus:plexus-interpolation:jar:1.13
+[DEBUG] Configuring mojo org.apache.maven.plugins:maven-resources-plugin:2.6:resources from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-resources-plugin:2.6, parent: sun.misc.Launcher$AppClassLoader@5c647e05]
+[DEBUG] Configuring mojo 'org.apache.maven.plugins:maven-resources-plugin:2.6:resources' with basic configurator -->
+[DEBUG]   (f) buildFilters = []
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) escapeWindowsPaths = true
+[DEBUG]   (s) includeEmptyDirs = false
+[DEBUG]   (s) outputDirectory = D:\idea\smart-dormitory-backend\target\classes
+[DEBUG]   (s) overwrite = false
+[DEBUG]   (f) project = MavenProject: com.example:smart-dormitory-backend:0.0.1-SNAPSHOT @ D:\idea\smart-dormitory-backend\pom.xml
+[DEBUG]   (s) resources = [Resource {targetPath: null, filtering: false, FileSet {directory: D:\idea\smart-dormitory-backend\src\main\resources, PatternSet [includes: {}, excludes: {}]}}]
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@6979efad
+[DEBUG]   (f) supportMultiLineFiltering = false
+[DEBUG]   (f) useBuildFilters = true
+[DEBUG]   (s) useDefaultDelimiters = true
+[DEBUG] -- end configuration --
+[DEBUG] properties used {file.encoding.pkg=sun.io, env.PROMPT=$P$G, env.IDEA_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\idea.vmoptions, env.=D:=D:\idea\smart-dormitory-backend, java.home=D:\java se\jre, env.DATAGRIP_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\datagrip.vmoptions, classworlds.conf=D:\maven-3.6.1\apache-maven-3.6.1\bin\..\bin\m2.conf, env.RUBYMINE_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\rubymine.vmoptions, env.GENICAM_CACHE_V2_4=D:\jixieshijue\genicam\cache, java.endorsed.dirs=D:\java se\jre\lib\endorsed, env.USERNAME=赖小明, sun.os.patch.level=, java.vendor.url=http://java.oracle.com/, env.COMPUTERNAME=LAPTOP-OPMS6UB7, env.=C:=C:\Users\赖小明, java.version=1.8.0_151, env.DRIVERDATA=C:\Windows\System32\Drivers\DriverData, env.WEBSTORM_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\webstorm.vmoptions, env.WEBIDE_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\webide.vmoptions, java.vendor.url.bug=http://bugreport.sun.com/bugreport/, env.USERPROFILE=C:\Users\赖小明, skipTests=true, env.JETBRAINS_CLIENT_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\jetbrains_client.vmoptions, env.DATASPELL_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\dataspell.vmoptions, env.PHPSTORM_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\phpstorm.vmoptions, user.name=赖小明, sun.io.unicode.encoding=UnicodeLittle, sun.jnu.encoding=GBK, java.runtime.name=Java(TM) SE Runtime Environment, env.LOCALAPPDATA=C:\Users\赖小明\AppData\Local, env.COMMONPROGRAMW6432=C:\Program Files\Common Files, java.specification.name=Java Platform API Specification, user.timezone=, user.script=, path.separator=;, env.MAVEN_CMD_LINE_ARGS=clean package -DskipTests -X, env.PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel, file.encoding=GBK, env.STUDIO_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\studio.vmoptions, sun.java.command=org.codehaus.plexus.classworlds.launcher.Launcher clean package -DskipTests -X, env.NUMBER_OF_PROCESSORS=16, env.APPDATA=C:\Users\赖小明\AppData\Roaming, env.WINDIR=C:\Windows, env.PYCHARM_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\pycharm.vmoptions, java.io.tmpdir=C:\Users\赖小明\AppData\Local\Temp\, user.language=zh, line.separator=
+, env.GATEWAY_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\gateway.vmoptions, env.COMMONPROGRAMFILES=C:\Program Files\Common Files, java.vm.info=mixed mode, sun.desktop=windows, java.vm.specification.name=Java Virtual Machine Specification, project.reporting.outputEncoding=UTF-8, env.VPRO32_ROOT=C:\Program Files (x86)\Cognex\VisionPro, env.PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC, env.WDIR=D:\, env.ONEDRIVE=C:\Users\赖小明\OneDrive, env.USERDOMAIN_ROAMINGPROFILE=LAPTOP-OPMS6UB7, env.RIDER_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\rider.vmoptions, env.LOGONSERVER=\\LAPTOP-OPMS6UB7, env.PSMODULEPATH=C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules, env.DCCKVISIONPLUS=D:\新建文件夹 (4)\VisionPlus, java.awt.printerjob=sun.awt.windows.WPrinterJob, env.JAVACMD=D:\java se\bin\java.exe, env.JVMCONFIG=\.mvn\jvm.config, env.PUBLIC=C:\Users\Public, env.USERDOMAIN=LAPTOP-OPMS6UB7, env.JETBRAINSCLIENT_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\jetbrainsclient.vmoptions, env.PROCESSOR_LEVEL=6, env.PROGRAMFILES(X86)=C:\Program Files (x86), env.=EXITCODE=00000000, env.CLASSPATH=.;D:\java se/lib/dt.jar;D:\java se/lib/tools.jar , os.name=Windows 10, java.specification.vendor=Oracle Corporation, env.TMP=C:\Users\赖小明\AppData\Local\Temp, java.vm.name=Java HotSpot(TM) 64-Bit Server VM, env.OS=Windows_NT, java.library.path=D:\java se\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;D:\java se\bin;D:\java se\bin;D:\xuniji\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.1\bin;D:\新建文件夹 (3)\Bandizip\;D:\n;de.js\;D:\Git\cmd;C:\nvm;C:\Program Files\nodejs;D:\;D:\apache-jmeter-5.6.3\bin;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Common Files\Pleora\eBUS SDK;D:\jixieshijue\VisionPro\bin;%CATALINA_HOME%\bin;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\nodejs1\;D:\python\Scripts\;D:\python\;C:\Users\赖小明\AppData\Local\Microsoft\WindowsApps;D:\赖小明\Microsoft VS Code\bin;C:\nvm;C:\Program Files\nodejs;D:\maven-3.6.1\apache-maven-3.6.1\bin;D:\Harmony\Dev\DevEco Studio\bin;;C:\msys64\ucrt64\bin;C:\Users\赖小明\.dotnet\tools;C:\Users\赖小明\AppData\Roaming\npm;., env.PROGRAMW6432=C:\Program Files, env.PATH=D:\java se\bin;D:\java se\bin;D:\xuniji\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.1\bin;D:\新建文件夹 (3)\Bandizip\;D:\n;de.js\;D:\Git\cmd;C:\nvm;C:\Program Files\nodejs;D:\;D:\apache-jmeter-5.6.3\bin;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Common Files\Pleora\eBUS SDK;D:\jixieshijue\VisionPro\bin;%CATALINA_HOME%\bin;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\nodejs1\;D:\python\Scripts\;D:\python\;C:\Users\赖小明\AppData\Local\Microsoft\WindowsApps;D:\赖小明\Microsoft VS Code\bin;C:\nvm;C:\Program Files\nodejs;D:\maven-3.6.1\apache-maven-3.6.1\bin;D:\Harmony\Dev\DevEco Studio\bin;;C:\msys64\ucrt64\bin;C:\Users\赖小明\.dotnet\tools;C:\Users\赖小明\AppData\Roaming\npm, library.jansi.path=D:\maven-3.6.1\apache-maven-3.6.1\bin\..\lib\jansi-native, java.class.version=52.0, spring-boot.version=2.6.13, maven.multiModuleProjectDirectory=D:\idea\smart-dormitory-backend, env.CLION_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\clion.vmoptions, env.HOMEDRIVE=C:, env.SYSTEMROOT=C:\Windows, env.COMSPEC=C:\Windows\system32\cmd.exe, sun.boot.library.path=D:\java se\jre\bin, project.build.sourceEncoding=UTF-8, env.SYSTEMDRIVE=C:, env.PROCESSOR_REVISION=9a03, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, java.awt.graphicsenv=sun.awt.Win32GraphicsEnvironment, user.variant=, env.GENICAM_ROOT_V2_4=D:\jixieshijue\genicam, env.PROGRAMFILES=C:\Program Files, java.vm.specification.version=1.8, JAVA_HOME=D:\java se, env.PROGRAMDATA=C:\ProgramData, awt.toolkit=sun.awt.windows.WToolkit, env.MAVEN_HOME=D:\maven-3.6.1\apache-maven-3.6.1\bin\.., sun.cpu.isalist=amd64, sun.stderr.encoding=ms936, env.MAVEN_PROJECTBASEDIR=D:\idea\smart-dormitory-backend, java.ext.dirs=D:\java se\jre\lib\ext;C:\Windows\Sun\Java\lib\ext, os.version=10.0, env.ERROR_CODE=0, user.home=C:\Users\赖小明, java.vm.vendor=Oracle Corporation, env.APPCODE_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\appcode.vmoptions, env.JAVA_HOME=D:\java se, env.DEVECO STUDIO=D:\Harmony\Dev\DevEco Studio\bin;, user.dir=D:\idea\smart-dormitory-backend, maven.conf=D:\maven-3.6.1\apache-maven-3.6.1\bin\../conf, env.COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files, env.GOLAND_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\goland.vmoptions, sun.cpu.endian=little, env.SS-ROOT=C:\Program Files (x86)\senseshield\ss, env.VPRO_ROOT=D:\jixieshijue\VisionPro, env.ZES_ENABLE_SYSMAN=1, env.ALLUSERSPROFILE=C:\ProgramData, env.NVM_SYMLINK=C:\Program Files\nodejs, env.CLASSWORLDS_LAUNCHER=org.codehaus.plexus.classworlds.launcher.Launcher, env.PROCESSOR_ARCHITECTURE=AMD64, java.vm.version=25.151-b12, java.class.path=D:\maven-3.6.1\apache-maven-3.6.1\bin\..\boot\plexus-classworlds-2.6.0.jar, env.=::=::\, env.HOMEPATH=\Users\赖小明, env.EXEC_DIR=D:\idea\smart-dormitory-backend, env.NVM_HOME=C:\nvm, os.arch=amd64, maven.build.version=Apache Maven 3.6.1 (d66c9c0b3152b2e69ee9bac180bb8fcc8e6af555; 2019-04-05T03:00:29+08:00), env.DEVECOSTUDIO_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\devecostudio.vmoptions, env.SESSIONNAME=Console, sun.java.launcher=SUN_STANDARD, java.vm.specification.vendor=Oracle Corporation, file.separator=\, java.runtime.version=1.8.0_151-b12, sun.boot.class.path=D:\java se\jre\lib\resources.jar;D:\java se\jre\lib\rt.jar;D:\java se\jre\lib\sunrsasign.jar;D:\java se\jre\lib\jsse.jar;D:\java se\jre\lib\jce.jar;D:\java se\jre\lib\charsets.jar;D:\java se\jre\lib\jfr.jar;D:\java se\jre\classes, maven.version=3.6.1, env.TEMP=C:\Users\赖小明\AppData\Local\Temp, user.country=CN, maven.home=D:\maven-3.6.1\apache-maven-3.6.1\bin\.., maven.compiler.target=1.8, java.vendor=Oracle Corporation, env.CLASSWORLDS_JAR="D:\maven-3.6.1\apache-maven-3.6.1\bin\..\boot\plexus-classworlds-2.6.0.jar", maven.compiler.source=1.8, java.specification.version=1.8, maven.compiler.executable=D:\java se\bin\javac.exe, sun.arch.data.model=64}
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[DEBUG] resource with targetPath null
+directory D:\idea\smart-dormitory-backend\src\main\resources
+excludes []
+includes []
+[DEBUG] ignoreDelta true
+[INFO] Copying 7 resources
+[DEBUG] file application-prod.yml has a filtered file extension
+[DEBUG] copy D:\idea\smart-dormitory-backend\src\main\resources\application-prod.yml to D:\idea\smart-dormitory-backend\target\classes\application-prod.yml
+[DEBUG] file application.properties has a filtered file extension
+[DEBUG] copy D:\idea\smart-dormitory-backend\src\main\resources\application.properties to D:\idea\smart-dormitory-backend\target\classes\application.properties
+[DEBUG] file application.yml has a filtered file extension
+[DEBUG] copy D:\idea\smart-dormitory-backend\src\main\resources\application.yml to D:\idea\smart-dormitory-backend\target\classes\application.yml
+[DEBUG] file mapper.xml has a filtered file extension
+[DEBUG] copy D:\idea\smart-dormitory-backend\src\main\resources\mapper.xml to D:\idea\smart-dormitory-backend\target\classes\mapper.xml
+[DEBUG] file MANIFEST.MF has a filtered file extension
+[DEBUG] copy D:\idea\smart-dormitory-backend\src\main\resources\META-INF\MANIFEST.MF to D:\idea\smart-dormitory-backend\target\classes\META-INF\MANIFEST.MF
+[DEBUG] file index.html has a filtered file extension
+[DEBUG] copy D:\idea\smart-dormitory-backend\src\main\resources\static\index.html to D:\idea\smart-dormitory-backend\target\classes\static\index.html
+[DEBUG] file pom.xml has a filtered file extension
+[DEBUG] copy D:\idea\smart-dormitory-backend\src\main\resources\static\pom.xml to D:\idea\smart-dormitory-backend\target\classes\static\pom.xml
+[DEBUG] no use filter components
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ smart-dormitory-backend ---
+[DEBUG] Dependency collection stats: {ConflictMarker.analyzeTime=64600, ConflictMarker.markTime=34400, ConflictMarker.nodeCount=118, ConflictIdSorter.graphTime=52800, ConflictIdSorter.topsortTime=23400, ConflictIdSorter.conflictIdCount=45, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=770700, ConflictResolver.conflictItemCount=72, DefaultDependencyCollector.collectTime=141196700, DefaultDependencyCollector.transformTime=961700}
+[DEBUG] org.apache.maven.plugins:maven-compiler-plugin:jar:3.8.1:
+[DEBUG]    org.apache.maven:maven-plugin-api:jar:3.0:compile
+[DEBUG]       org.apache.maven:maven-model:jar:3.0:compile
+[DEBUG]       org.sonatype.sisu:sisu-inject-plexus:jar:1.4.2:compile
+[DEBUG]          org.sonatype.sisu:sisu-inject-bean:jar:1.4.2:compile
+[DEBUG]             org.sonatype.sisu:sisu-guice:jar:noaop:2.1.7:compile
+[DEBUG]    org.apache.maven:maven-artifact:jar:3.0:compile
+[DEBUG]       org.codehaus.plexus:plexus-utils:jar:2.0.4:compile
+[DEBUG]    org.apache.maven:maven-core:jar:3.0:compile
+[DEBUG]       org.apache.maven:maven-settings:jar:3.0:compile
+[DEBUG]       org.apache.maven:maven-settings-builder:jar:3.0:compile
+[DEBUG]       org.apache.maven:maven-repository-metadata:jar:3.0:compile
+[DEBUG]       org.apache.maven:maven-model-builder:jar:3.0:compile
+[DEBUG]       org.apache.maven:maven-aether-provider:jar:3.0:runtime
+[DEBUG]       org.sonatype.aether:aether-impl:jar:1.7:compile
+[DEBUG]          org.sonatype.aether:aether-spi:jar:1.7:compile
+[DEBUG]       org.sonatype.aether:aether-api:jar:1.7:compile
+[DEBUG]       org.sonatype.aether:aether-util:jar:1.7:compile
+[DEBUG]       org.codehaus.plexus:plexus-interpolation:jar:1.14:compile
+[DEBUG]       org.codehaus.plexus:plexus-classworlds:jar:2.2.3:compile
+[DEBUG]       org.codehaus.plexus:plexus-component-annotations:jar:1.7.1:compile
+[DEBUG]       org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3:compile
+[DEBUG]          org.sonatype.plexus:plexus-cipher:jar:1.4:compile
+[DEBUG]    org.apache.maven.shared:maven-shared-utils:jar:3.2.1:compile
+[DEBUG]       commons-io:commons-io:jar:2.5:compile
+[DEBUG]    org.apache.maven.shared:maven-shared-incremental:jar:1.1:compile
+[DEBUG]    org.codehaus.plexus:plexus-java:jar:0.9.10:compile
+[DEBUG]       org.ow2.asm:asm:jar:6.2:compile
+[DEBUG]       com.thoughtworks.qdox:qdox:jar:2.0-M9:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-api:jar:2.8.4:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-manager:jar:2.8.4:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-javac:jar:2.8.4:runtime
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.8.1
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.8.1
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.8.1
+[DEBUG]   Included: org.apache.maven.plugins:maven-compiler-plugin:jar:3.8.1
+[DEBUG]   Included: org.sonatype.sisu:sisu-inject-bean:jar:1.4.2
+[DEBUG]   Included: org.sonatype.sisu:sisu-guice:jar:noaop:2.1.7
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:2.0.4
+[DEBUG]   Included: org.sonatype.aether:aether-util:jar:1.7
+[DEBUG]   Included: org.codehaus.plexus:plexus-interpolation:jar:1.14
+[DEBUG]   Included: org.codehaus.plexus:plexus-component-annotations:jar:1.7.1
+[DEBUG]   Included: org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3
+[DEBUG]   Included: org.sonatype.plexus:plexus-cipher:jar:1.4
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-utils:jar:3.2.1
+[DEBUG]   Included: commons-io:commons-io:jar:2.5
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-incremental:jar:1.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-java:jar:0.9.10
+[DEBUG]   Included: org.ow2.asm:asm:jar:6.2
+[DEBUG]   Included: com.thoughtworks.qdox:qdox:jar:2.0-M9
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-api:jar:2.8.4
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-manager:jar:2.8.4
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-javac:jar:2.8.4
+[DEBUG] Configuring mojo org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-compiler-plugin:3.8.1, parent: sun.misc.Launcher$AppClassLoader@5c647e05]
+[DEBUG] Configuring mojo 'org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile' with basic configurator -->
+[DEBUG]   (f) basedir = D:\idea\smart-dormitory-backend
+[DEBUG]   (f) buildDirectory = D:\idea\smart-dormitory-backend\target
+[DEBUG]   (f) compilePath = [D:\idea\smart-dormitory-backend\target\classes, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-web\2.6.13\spring-boot-starter-web-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter\2.6.13\spring-boot-starter-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot\2.6.13\spring-boot-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-logging\2.6.13\spring-boot-starter-logging-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-classic\1.2.11\logback-classic-1.2.11.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-core\1.2.11\logback-core-1.2.11.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-json\2.6.13\spring-boot-starter-json-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.4\jackson-datatype-jdk8-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.4\jackson-datatype-jsr310-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.4\jackson-module-parameter-names-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-tomcat\2.6.13\spring-boot-starter-tomcat-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-core\9.0.68\tomcat-embed-core-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-el\9.0.68\tomcat-embed-el-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.68\tomcat-embed-websocket-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-web\5.3.23\spring-web-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-beans\5.3.23\spring-beans-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-webmvc\5.3.23\spring-webmvc-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-aop\5.3.23\spring-aop-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-context\5.3.23\spring-context-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-expression\5.3.23\spring-expression-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-starter\2.2.2\mybatis-spring-boot-starter-2.2.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-jdbc\2.6.13\spring-boot-starter-jdbc-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jdbc\5.3.23\spring-jdbc-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-tx\5.3.23\spring-tx-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\2.2.2\mybatis-spring-boot-autoconfigure-2.2.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis\3.5.9\mybatis-3.5.9.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis-spring\2.0.7\mybatis-spring-2.0.7.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-boot-starter\3.5.3\mybatis-plus-boot-starter-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus\3.5.3\mybatis-plus-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-extension\3.5.3\mybatis-plus-extension-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-core\3.5.3\mybatis-plus-core-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-annotation\3.5.3\mybatis-plus-annotation-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\github\jsqlparser\jsqlparser\4.4\jsqlparser-4.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-autoconfigure\2.6.13\spring-boot-autoconfigure-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-core\5.3.23\spring-core-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jcl\5.3.23\spring-jcl-5.3.23.jar]
+[DEBUG]   (f) compileSourceRoots = [D:\idea\smart-dormitory-backend\src\main\java]
+[DEBUG]   (f) compilerId = javac
+[DEBUG]   (f) debug = true
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) executable = D:\java se\bin\javac.exe
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) failOnWarning = false
+[DEBUG]   (f) forceJavacCompilerUse = false
+[DEBUG]   (f) fork = false
+[DEBUG]   (f) generatedSourcesDirectory = D:\idea\smart-dormitory-backend\target\generated-sources\annotations
+[DEBUG]   (f) mojoExecution = org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile {execution: default-compile}
+[DEBUG]   (f) optimize = false
+[DEBUG]   (f) outputDirectory = D:\idea\smart-dormitory-backend\target\classes
+[DEBUG]   (f) parameters = false
+[DEBUG]   (f) project = MavenProject: com.example:smart-dormitory-backend:0.0.1-SNAPSHOT @ D:\idea\smart-dormitory-backend\pom.xml
+[DEBUG]   (f) projectArtifact = com.example:smart-dormitory-backend:jar:0.0.1-SNAPSHOT
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@6979efad
+[DEBUG]   (f) showDeprecation = false
+[DEBUG]   (f) showWarnings = false
+[DEBUG]   (f) skipMultiThreadWarning = false
+[DEBUG]   (f) source = 1.8
+[DEBUG]   (f) staleMillis = 0
+[DEBUG]   (s) target = 1.8
+[DEBUG]   (f) useIncrementalCompilation = true
+[DEBUG]   (f) verbose = false
+[DEBUG] -- end configuration --
+[DEBUG] Using compiler 'javac'.
+[DEBUG] Adding D:\idea\smart-dormitory-backend\target\generated-sources\annotations to compile source roots:
+  D:\idea\smart-dormitory-backend\src\main\java
+[DEBUG] New compile source roots:
+  D:\idea\smart-dormitory-backend\src\main\java
+  D:\idea\smart-dormitory-backend\target\generated-sources\annotations
+[DEBUG] CompilerReuseStrategy: reuseCreated
+[DEBUG] useIncrementalCompilation enabled
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\config.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\Feedback.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\UserMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\DeviceLibraryMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\AlertRecordMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\dTO\CompleteDTO.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\ElectricityBill.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\utils\Result.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\SmartDormitoryBackendApplication.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\dTO\AdminLoginDTO.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\controller\AuthController.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\AlertRecord.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\service\DormitoryService.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\RepairMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\service\Impl\DormitoryServiceImpl.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\DormitoryMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\service\RepairService.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\dTO\AssignDTO.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\WorkerMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\demos\web\User.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\controller\DormitoryController.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\controller\FeedbackController.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\service\OperationLogService.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\ElectricityBillMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\Dormitory.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\FeedbackMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\controller\RepairController.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\dTO\LoginDTO.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\OperationLogMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\controller\DeviceLibraryController.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\DeviceLibrary.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\controller\OperationLogController.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\demos\web\PathVariableController.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\Worker.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\Repair.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\User.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\demos\web\BasicController.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\service\Impl\OperationLogServiceImpl.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\service\Impl\RepairServiceImpl.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\DormitoryApplication.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\OperationLog.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\dormitory\mapper\ViolationDeviceMapper.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\Entity\ViolationDevice.java
+[DEBUG] Stale source detected: D:\idea\smart-dormitory-backend\src\main\java\com\example\smartdormitorybackend\controller\ViolationDeviceController.java
+[INFO] Changes detected - recompiling the module!
+[DEBUG] Classpath:
+[DEBUG]  D:\idea\smart-dormitory-backend\target\classes
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-web\2.6.13\spring-boot-starter-web-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter\2.6.13\spring-boot-starter-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot\2.6.13\spring-boot-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-logging\2.6.13\spring-boot-starter-logging-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-classic\1.2.11\logback-classic-1.2.11.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-core\1.2.11\logback-core-1.2.11.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-json\2.6.13\spring-boot-starter-json-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.4\jackson-datatype-jdk8-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.4\jackson-datatype-jsr310-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.4\jackson-module-parameter-names-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-tomcat\2.6.13\spring-boot-starter-tomcat-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-core\9.0.68\tomcat-embed-core-9.0.68.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-el\9.0.68\tomcat-embed-el-9.0.68.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.68\tomcat-embed-websocket-9.0.68.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-web\5.3.23\spring-web-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-beans\5.3.23\spring-beans-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-webmvc\5.3.23\spring-webmvc-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-aop\5.3.23\spring-aop-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-context\5.3.23\spring-context-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-expression\5.3.23\spring-expression-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-starter\2.2.2\mybatis-spring-boot-starter-2.2.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-jdbc\2.6.13\spring-boot-starter-jdbc-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jdbc\5.3.23\spring-jdbc-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-tx\5.3.23\spring-tx-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\2.2.2\mybatis-spring-boot-autoconfigure-2.2.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis\3.5.9\mybatis-3.5.9.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis-spring\2.0.7\mybatis-spring-2.0.7.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-boot-starter\3.5.3\mybatis-plus-boot-starter-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus\3.5.3\mybatis-plus-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-extension\3.5.3\mybatis-plus-extension-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-core\3.5.3\mybatis-plus-core-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-annotation\3.5.3\mybatis-plus-annotation-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\github\jsqlparser\jsqlparser\4.4\jsqlparser-4.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-autoconfigure\2.6.13\spring-boot-autoconfigure-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-core\5.3.23\spring-core-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jcl\5.3.23\spring-jcl-5.3.23.jar
+[DEBUG] Source roots:
+[DEBUG]  D:\idea\smart-dormitory-backend\src\main\java
+[DEBUG]  D:\idea\smart-dormitory-backend\target\generated-sources\annotations
+[DEBUG] Command line options:
+[DEBUG] -d D:\idea\smart-dormitory-backend\target\classes -classpath D:\idea\smart-dormitory-backend\target\classes;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-web\2.6.13\spring-boot-starter-web-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter\2.6.13\spring-boot-starter-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot\2.6.13\spring-boot-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-logging\2.6.13\spring-boot-starter-logging-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-classic\1.2.11\logback-classic-1.2.11.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-core\1.2.11\logback-core-1.2.11.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-json\2.6.13\spring-boot-starter-json-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.4\jackson-datatype-jdk8-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.4\jackson-datatype-jsr310-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.4\jackson-module-parameter-names-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-tomcat\2.6.13\spring-boot-starter-tomcat-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-core\9.0.68\tomcat-embed-core-9.0.68.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-el\9.0.68\tomcat-embed-el-9.0.68.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.68\tomcat-embed-websocket-9.0.68.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-web\5.3.23\spring-web-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-beans\5.3.23\spring-beans-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-webmvc\5.3.23\spring-webmvc-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-aop\5.3.23\spring-aop-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-context\5.3.23\spring-context-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-expression\5.3.23\spring-expression-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-starter\2.2.2\mybatis-spring-boot-starter-2.2.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-jdbc\2.6.13\spring-boot-starter-jdbc-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jdbc\5.3.23\spring-jdbc-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-tx\5.3.23\spring-tx-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\2.2.2\mybatis-spring-boot-autoconfigure-2.2.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis\3.5.9\mybatis-3.5.9.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis-spring\2.0.7\mybatis-spring-2.0.7.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-boot-starter\3.5.3\mybatis-plus-boot-starter-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus\3.5.3\mybatis-plus-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-extension\3.5.3\mybatis-plus-extension-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-core\3.5.3\mybatis-plus-core-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-annotation\3.5.3\mybatis-plus-annotation-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\github\jsqlparser\jsqlparser\4.4\jsqlparser-4.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-autoconfigure\2.6.13\spring-boot-autoconfigure-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-core\5.3.23\spring-core-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jcl\5.3.23\spring-jcl-5.3.23.jar; -sourcepath D:\idea\smart-dormitory-backend\src\main\java;D:\idea\smart-dormitory-backend\target\generated-sources\annotations; -s D:\idea\smart-dormitory-backend\target\generated-sources\annotations -g -nowarn -target 1.8 -source 1.8 -encoding UTF-8
+[DEBUG] incrementalBuildHelper#beforeRebuildExecution
+[INFO] Compiling 44 source files to D:\idea\smart-dormitory-backend\target\classes
+[DEBUG] incrementalBuildHelper#afterRebuildExecution
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ smart-dormitory-backend ---
+[DEBUG] Configuring mojo org.apache.maven.plugins:maven-resources-plugin:2.6:testResources from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-resources-plugin:2.6, parent: sun.misc.Launcher$AppClassLoader@5c647e05]
+[DEBUG] Configuring mojo 'org.apache.maven.plugins:maven-resources-plugin:2.6:testResources' with basic configurator -->
+[DEBUG]   (f) buildFilters = []
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) escapeWindowsPaths = true
+[DEBUG]   (s) includeEmptyDirs = false
+[DEBUG]   (s) outputDirectory = D:\idea\smart-dormitory-backend\target\test-classes
+[DEBUG]   (s) overwrite = false
+[DEBUG]   (f) project = MavenProject: com.example:smart-dormitory-backend:0.0.1-SNAPSHOT @ D:\idea\smart-dormitory-backend\pom.xml
+[DEBUG]   (s) resources = [Resource {targetPath: null, filtering: false, FileSet {directory: D:\idea\smart-dormitory-backend\src\test\resources, PatternSet [includes: {}, excludes: {}]}}]
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@6979efad
+[DEBUG]   (f) supportMultiLineFiltering = false
+[DEBUG]   (f) useBuildFilters = true
+[DEBUG]   (s) useDefaultDelimiters = true
+[DEBUG] -- end configuration --
+[DEBUG] properties used {file.encoding.pkg=sun.io, env.PROMPT=$P$G, env.IDEA_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\idea.vmoptions, env.=D:=D:\idea\smart-dormitory-backend, java.home=D:\java se\jre, env.DATAGRIP_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\datagrip.vmoptions, classworlds.conf=D:\maven-3.6.1\apache-maven-3.6.1\bin\..\bin\m2.conf, env.RUBYMINE_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\rubymine.vmoptions, env.GENICAM_CACHE_V2_4=D:\jixieshijue\genicam\cache, java.endorsed.dirs=D:\java se\jre\lib\endorsed, env.USERNAME=赖小明, sun.os.patch.level=, java.vendor.url=http://java.oracle.com/, env.COMPUTERNAME=LAPTOP-OPMS6UB7, env.=C:=C:\Users\赖小明, java.version=1.8.0_151, env.DRIVERDATA=C:\Windows\System32\Drivers\DriverData, env.WEBSTORM_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\webstorm.vmoptions, env.WEBIDE_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\webide.vmoptions, java.vendor.url.bug=http://bugreport.sun.com/bugreport/, env.USERPROFILE=C:\Users\赖小明, skipTests=true, env.JETBRAINS_CLIENT_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\jetbrains_client.vmoptions, env.DATASPELL_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\dataspell.vmoptions, env.PHPSTORM_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\phpstorm.vmoptions, user.name=赖小明, sun.io.unicode.encoding=UnicodeLittle, sun.jnu.encoding=GBK, java.runtime.name=Java(TM) SE Runtime Environment, env.LOCALAPPDATA=C:\Users\赖小明\AppData\Local, env.COMMONPROGRAMW6432=C:\Program Files\Common Files, java.specification.name=Java Platform API Specification, user.timezone=, user.script=, path.separator=;, env.MAVEN_CMD_LINE_ARGS=clean package -DskipTests -X, env.PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel, file.encoding=GBK, env.STUDIO_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\studio.vmoptions, sun.java.command=org.codehaus.plexus.classworlds.launcher.Launcher clean package -DskipTests -X, env.NUMBER_OF_PROCESSORS=16, env.APPDATA=C:\Users\赖小明\AppData\Roaming, env.WINDIR=C:\Windows, env.PYCHARM_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\pycharm.vmoptions, java.io.tmpdir=C:\Users\赖小明\AppData\Local\Temp\, user.language=zh, line.separator=
+, env.GATEWAY_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\gateway.vmoptions, env.COMMONPROGRAMFILES=C:\Program Files\Common Files, java.vm.info=mixed mode, sun.desktop=windows, java.vm.specification.name=Java Virtual Machine Specification, project.reporting.outputEncoding=UTF-8, env.VPRO32_ROOT=C:\Program Files (x86)\Cognex\VisionPro, env.PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC, env.WDIR=D:\, env.ONEDRIVE=C:\Users\赖小明\OneDrive, env.USERDOMAIN_ROAMINGPROFILE=LAPTOP-OPMS6UB7, env.RIDER_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\rider.vmoptions, env.LOGONSERVER=\\LAPTOP-OPMS6UB7, env.PSMODULEPATH=C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules, env.DCCKVISIONPLUS=D:\新建文件夹 (4)\VisionPlus, java.awt.printerjob=sun.awt.windows.WPrinterJob, env.JAVACMD=D:\java se\bin\java.exe, env.JVMCONFIG=\.mvn\jvm.config, env.PUBLIC=C:\Users\Public, env.USERDOMAIN=LAPTOP-OPMS6UB7, env.JETBRAINSCLIENT_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\jetbrainsclient.vmoptions, env.PROCESSOR_LEVEL=6, env.PROGRAMFILES(X86)=C:\Program Files (x86), env.=EXITCODE=00000000, env.CLASSPATH=.;D:\java se/lib/dt.jar;D:\java se/lib/tools.jar , os.name=Windows 10, java.specification.vendor=Oracle Corporation, env.TMP=C:\Users\赖小明\AppData\Local\Temp, java.vm.name=Java HotSpot(TM) 64-Bit Server VM, env.OS=Windows_NT, java.library.path=D:\java se\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;D:\java se\bin;D:\java se\bin;D:\xuniji\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.1\bin;D:\新建文件夹 (3)\Bandizip\;D:\n;de.js\;D:\Git\cmd;C:\nvm;C:\Program Files\nodejs;D:\;D:\apache-jmeter-5.6.3\bin;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Common Files\Pleora\eBUS SDK;D:\jixieshijue\VisionPro\bin;%CATALINA_HOME%\bin;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\nodejs1\;D:\python\Scripts\;D:\python\;C:\Users\赖小明\AppData\Local\Microsoft\WindowsApps;D:\赖小明\Microsoft VS Code\bin;C:\nvm;C:\Program Files\nodejs;D:\maven-3.6.1\apache-maven-3.6.1\bin;D:\Harmony\Dev\DevEco Studio\bin;;C:\msys64\ucrt64\bin;C:\Users\赖小明\.dotnet\tools;C:\Users\赖小明\AppData\Roaming\npm;., env.PROGRAMW6432=C:\Program Files, env.PATH=D:\java se\bin;D:\java se\bin;D:\xuniji\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.1\bin;D:\新建文件夹 (3)\Bandizip\;D:\n;de.js\;D:\Git\cmd;C:\nvm;C:\Program Files\nodejs;D:\;D:\apache-jmeter-5.6.3\bin;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Common Files\Pleora\eBUS SDK;D:\jixieshijue\VisionPro\bin;%CATALINA_HOME%\bin;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\nodejs1\;D:\python\Scripts\;D:\python\;C:\Users\赖小明\AppData\Local\Microsoft\WindowsApps;D:\赖小明\Microsoft VS Code\bin;C:\nvm;C:\Program Files\nodejs;D:\maven-3.6.1\apache-maven-3.6.1\bin;D:\Harmony\Dev\DevEco Studio\bin;;C:\msys64\ucrt64\bin;C:\Users\赖小明\.dotnet\tools;C:\Users\赖小明\AppData\Roaming\npm, library.jansi.path=D:\maven-3.6.1\apache-maven-3.6.1\bin\..\lib\jansi-native, java.class.version=52.0, spring-boot.version=2.6.13, maven.multiModuleProjectDirectory=D:\idea\smart-dormitory-backend, env.CLION_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\clion.vmoptions, env.HOMEDRIVE=C:, env.SYSTEMROOT=C:\Windows, env.COMSPEC=C:\Windows\system32\cmd.exe, sun.boot.library.path=D:\java se\jre\bin, project.build.sourceEncoding=UTF-8, env.SYSTEMDRIVE=C:, env.PROCESSOR_REVISION=9a03, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, java.awt.graphicsenv=sun.awt.Win32GraphicsEnvironment, user.variant=, env.GENICAM_ROOT_V2_4=D:\jixieshijue\genicam, env.PROGRAMFILES=C:\Program Files, java.vm.specification.version=1.8, JAVA_HOME=D:\java se, env.PROGRAMDATA=C:\ProgramData, awt.toolkit=sun.awt.windows.WToolkit, env.MAVEN_HOME=D:\maven-3.6.1\apache-maven-3.6.1\bin\.., sun.cpu.isalist=amd64, sun.stderr.encoding=ms936, env.MAVEN_PROJECTBASEDIR=D:\idea\smart-dormitory-backend, java.ext.dirs=D:\java se\jre\lib\ext;C:\Windows\Sun\Java\lib\ext, os.version=10.0, env.ERROR_CODE=0, user.home=C:\Users\赖小明, java.vm.vendor=Oracle Corporation, env.APPCODE_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\appcode.vmoptions, env.JAVA_HOME=D:\java se, env.DEVECO STUDIO=D:\Harmony\Dev\DevEco Studio\bin;, user.dir=D:\idea\smart-dormitory-backend, maven.conf=D:\maven-3.6.1\apache-maven-3.6.1\bin\../conf, env.COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files, env.GOLAND_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\goland.vmoptions, sun.cpu.endian=little, env.SS-ROOT=C:\Program Files (x86)\senseshield\ss, env.VPRO_ROOT=D:\jixieshijue\VisionPro, env.ZES_ENABLE_SYSMAN=1, env.ALLUSERSPROFILE=C:\ProgramData, env.NVM_SYMLINK=C:\Program Files\nodejs, env.CLASSWORLDS_LAUNCHER=org.codehaus.plexus.classworlds.launcher.Launcher, env.PROCESSOR_ARCHITECTURE=AMD64, java.vm.version=25.151-b12, java.class.path=D:\maven-3.6.1\apache-maven-3.6.1\bin\..\boot\plexus-classworlds-2.6.0.jar, env.=::=::\, env.HOMEPATH=\Users\赖小明, env.EXEC_DIR=D:\idea\smart-dormitory-backend, env.NVM_HOME=C:\nvm, os.arch=amd64, maven.build.version=Apache Maven 3.6.1 (d66c9c0b3152b2e69ee9bac180bb8fcc8e6af555; 2019-04-05T03:00:29+08:00), env.DEVECOSTUDIO_VM_OPTIONS=D:\eaea\Documents\windows\windows\2022\vmoptions\devecostudio.vmoptions, env.SESSIONNAME=Console, sun.java.launcher=SUN_STANDARD, java.vm.specification.vendor=Oracle Corporation, file.separator=\, java.runtime.version=1.8.0_151-b12, sun.boot.class.path=D:\java se\jre\lib\resources.jar;D:\java se\jre\lib\rt.jar;D:\java se\jre\lib\sunrsasign.jar;D:\java se\jre\lib\jsse.jar;D:\java se\jre\lib\jce.jar;D:\java se\jre\lib\charsets.jar;D:\java se\jre\lib\jfr.jar;D:\java se\jre\classes, maven.version=3.6.1, env.TEMP=C:\Users\赖小明\AppData\Local\Temp, user.country=CN, maven.home=D:\maven-3.6.1\apache-maven-3.6.1\bin\.., maven.compiler.target=1.8, java.vendor=Oracle Corporation, env.CLASSWORLDS_JAR="D:\maven-3.6.1\apache-maven-3.6.1\bin\..\boot\plexus-classworlds-2.6.0.jar", maven.compiler.source=1.8, java.specification.version=1.8, maven.compiler.executable=D:\java se\bin\javac.exe, sun.arch.data.model=64}
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[DEBUG] resource with targetPath null
+directory D:\idea\smart-dormitory-backend\src\test\resources
+excludes []
+includes []
+[INFO] skip non existing resourceDirectory D:\idea\smart-dormitory-backend\src\test\resources
+[DEBUG] no use filter components
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:testCompile (default-testCompile) @ smart-dormitory-backend ---
+[DEBUG] Configuring mojo org.apache.maven.plugins:maven-compiler-plugin:3.8.1:testCompile from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-compiler-plugin:3.8.1, parent: sun.misc.Launcher$AppClassLoader@5c647e05]
+[DEBUG] Configuring mojo 'org.apache.maven.plugins:maven-compiler-plugin:3.8.1:testCompile' with basic configurator -->
+[DEBUG]   (f) basedir = D:\idea\smart-dormitory-backend
+[DEBUG]   (f) buildDirectory = D:\idea\smart-dormitory-backend\target
+[DEBUG]   (f) compilePath = [D:\idea\smart-dormitory-backend\target\classes, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-web\2.6.13\spring-boot-starter-web-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter\2.6.13\spring-boot-starter-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot\2.6.13\spring-boot-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-logging\2.6.13\spring-boot-starter-logging-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-classic\1.2.11\logback-classic-1.2.11.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-core\1.2.11\logback-core-1.2.11.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-json\2.6.13\spring-boot-starter-json-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.4\jackson-datatype-jdk8-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.4\jackson-datatype-jsr310-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.4\jackson-module-parameter-names-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-tomcat\2.6.13\spring-boot-starter-tomcat-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-core\9.0.68\tomcat-embed-core-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-el\9.0.68\tomcat-embed-el-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.68\tomcat-embed-websocket-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-web\5.3.23\spring-web-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-beans\5.3.23\spring-beans-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-webmvc\5.3.23\spring-webmvc-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-aop\5.3.23\spring-aop-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-context\5.3.23\spring-context-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-expression\5.3.23\spring-expression-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-starter\2.2.2\mybatis-spring-boot-starter-2.2.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-jdbc\2.6.13\spring-boot-starter-jdbc-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jdbc\5.3.23\spring-jdbc-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-tx\5.3.23\spring-tx-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\2.2.2\mybatis-spring-boot-autoconfigure-2.2.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis\3.5.9\mybatis-3.5.9.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis-spring\2.0.7\mybatis-spring-2.0.7.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-boot-starter\3.5.3\mybatis-plus-boot-starter-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus\3.5.3\mybatis-plus-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-extension\3.5.3\mybatis-plus-extension-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-core\3.5.3\mybatis-plus-core-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-annotation\3.5.3\mybatis-plus-annotation-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\github\jsqlparser\jsqlparser\4.4\jsqlparser-4.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-autoconfigure\2.6.13\spring-boot-autoconfigure-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-core\5.3.23\spring-core-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jcl\5.3.23\spring-jcl-5.3.23.jar]
+[DEBUG]   (f) compileSourceRoots = [D:\idea\smart-dormitory-backend\src\test\java]
+[DEBUG]   (f) compilerId = javac
+[DEBUG]   (f) debug = true
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) executable = D:\java se\bin\javac.exe
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) failOnWarning = false
+[DEBUG]   (f) forceJavacCompilerUse = false
+[DEBUG]   (f) fork = false
+[DEBUG]   (f) generatedTestSourcesDirectory = D:\idea\smart-dormitory-backend\target\generated-test-sources\test-annotations
+[DEBUG]   (f) mojoExecution = org.apache.maven.plugins:maven-compiler-plugin:3.8.1:testCompile {execution: default-testCompile}
+[DEBUG]   (f) optimize = false
+[DEBUG]   (f) outputDirectory = D:\idea\smart-dormitory-backend\target\test-classes
+[DEBUG]   (f) parameters = false
+[DEBUG]   (f) project = MavenProject: com.example:smart-dormitory-backend:0.0.1-SNAPSHOT @ D:\idea\smart-dormitory-backend\pom.xml
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@6979efad
+[DEBUG]   (f) showDeprecation = false
+[DEBUG]   (f) showWarnings = false
+[DEBUG]   (f) skipMultiThreadWarning = false
+[DEBUG]   (f) source = 1.8
+[DEBUG]   (f) staleMillis = 0
+[DEBUG]   (s) target = 1.8
+[DEBUG]   (f) testPath = [D:\idea\smart-dormitory-backend\target\test-classes, D:\idea\smart-dormitory-backend\target\classes, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-web\2.6.13\spring-boot-starter-web-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter\2.6.13\spring-boot-starter-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot\2.6.13\spring-boot-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-logging\2.6.13\spring-boot-starter-logging-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-classic\1.2.11\logback-classic-1.2.11.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-core\1.2.11\logback-core-1.2.11.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-json\2.6.13\spring-boot-starter-json-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.4\jackson-datatype-jdk8-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.4\jackson-datatype-jsr310-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.4\jackson-module-parameter-names-2.13.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-tomcat\2.6.13\spring-boot-starter-tomcat-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-core\9.0.68\tomcat-embed-core-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-el\9.0.68\tomcat-embed-el-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.68\tomcat-embed-websocket-9.0.68.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-web\5.3.23\spring-web-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-beans\5.3.23\spring-beans-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-webmvc\5.3.23\spring-webmvc-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-aop\5.3.23\spring-aop-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-context\5.3.23\spring-context-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-expression\5.3.23\spring-expression-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-starter\2.2.2\mybatis-spring-boot-starter-2.2.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-jdbc\2.6.13\spring-boot-starter-jdbc-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jdbc\5.3.23\spring-jdbc-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-tx\5.3.23\spring-tx-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\2.2.2\mybatis-spring-boot-autoconfigure-2.2.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis\3.5.9\mybatis-3.5.9.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis-spring\2.0.7\mybatis-spring-2.0.7.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-boot-starter\3.5.3\mybatis-plus-boot-starter-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus\3.5.3\mybatis-plus-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-extension\3.5.3\mybatis-plus-extension-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-core\3.5.3\mybatis-plus-core-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-annotation\3.5.3\mybatis-plus-annotation-3.5.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\github\jsqlparser\jsqlparser\4.4\jsqlparser-4.4.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-autoconfigure\2.6.13\spring-boot-autoconfigure-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\mysql\mysql-connector-j\8.0.31\mysql-connector-j-8.0.31.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-test\2.6.13\spring-boot-starter-test-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-test\2.6.13\spring-boot-test-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-test-autoconfigure\2.6.13\spring-boot-test-autoconfigure-2.6.13.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\jayway\jsonpath\json-path\2.6.0\json-path-2.6.0.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\minidev\json-smart\2.4.8\json-smart-2.4.8.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\minidev\accessors-smart\2.4.8\accessors-smart-2.4.8.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\ow2\asm\asm\9.1\asm-9.1.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\assertj\assertj-core\3.21.0\assertj-core-3.21.0.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter\5.8.2\junit-jupiter-5.8.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-params\5.8.2\junit-jupiter-params-5.8.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-engine\5.8.2\junit-jupiter-engine-5.8.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\platform\junit-platform-engine\1.8.2\junit-platform-engine-1.8.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mockito\mockito-core\4.0.0\mockito-core-4.0.0.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\bytebuddy\byte-buddy\1.11.22\byte-buddy-1.11.22.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\bytebuddy\byte-buddy-agent\1.11.22\byte-buddy-agent-1.11.22.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\objenesis\objenesis\3.2\objenesis-3.2.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mockito\mockito-junit-jupiter\4.0.0\mockito-junit-jupiter-4.0.0.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-core\5.3.23\spring-core-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jcl\5.3.23\spring-jcl-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-test\5.3.23\spring-test-5.3.23.jar, D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\xmlunit\xmlunit-core\2.8.4\xmlunit-core-2.8.4.jar]
+[DEBUG]   (f) useIncrementalCompilation = true
+[DEBUG]   (f) verbose = false
+[DEBUG] -- end configuration --
+[DEBUG] Using compiler 'javac'.
+[DEBUG] Adding D:\idea\smart-dormitory-backend\target\generated-test-sources\test-annotations to test-compile source roots:
+  D:\idea\smart-dormitory-backend\src\test\java
+[DEBUG] New test-compile source roots:
+  D:\idea\smart-dormitory-backend\src\test\java
+  D:\idea\smart-dormitory-backend\target\generated-test-sources\test-annotations
+[DEBUG] CompilerReuseStrategy: reuseCreated
+[DEBUG] useIncrementalCompilation enabled
+[DEBUG] New dependency detected: D:\idea\smart-dormitory-backend\target\classes
+[INFO] Changes detected - recompiling the module!
+[DEBUG] Classpath:
+[DEBUG]  D:\idea\smart-dormitory-backend\target\test-classes
+[DEBUG]  D:\idea\smart-dormitory-backend\target\classes
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-web\2.6.13\spring-boot-starter-web-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter\2.6.13\spring-boot-starter-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot\2.6.13\spring-boot-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-logging\2.6.13\spring-boot-starter-logging-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-classic\1.2.11\logback-classic-1.2.11.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-core\1.2.11\logback-core-1.2.11.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-json\2.6.13\spring-boot-starter-json-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.4\jackson-datatype-jdk8-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.4\jackson-datatype-jsr310-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.4\jackson-module-parameter-names-2.13.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-tomcat\2.6.13\spring-boot-starter-tomcat-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-core\9.0.68\tomcat-embed-core-9.0.68.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-el\9.0.68\tomcat-embed-el-9.0.68.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.68\tomcat-embed-websocket-9.0.68.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-web\5.3.23\spring-web-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-beans\5.3.23\spring-beans-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-webmvc\5.3.23\spring-webmvc-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-aop\5.3.23\spring-aop-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-context\5.3.23\spring-context-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-expression\5.3.23\spring-expression-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-starter\2.2.2\mybatis-spring-boot-starter-2.2.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-jdbc\2.6.13\spring-boot-starter-jdbc-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jdbc\5.3.23\spring-jdbc-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-tx\5.3.23\spring-tx-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\2.2.2\mybatis-spring-boot-autoconfigure-2.2.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis\3.5.9\mybatis-3.5.9.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis-spring\2.0.7\mybatis-spring-2.0.7.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-boot-starter\3.5.3\mybatis-plus-boot-starter-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus\3.5.3\mybatis-plus-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-extension\3.5.3\mybatis-plus-extension-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-core\3.5.3\mybatis-plus-core-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-annotation\3.5.3\mybatis-plus-annotation-3.5.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\github\jsqlparser\jsqlparser\4.4\jsqlparser-4.4.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-autoconfigure\2.6.13\spring-boot-autoconfigure-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\mysql\mysql-connector-j\8.0.31\mysql-connector-j-8.0.31.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-test\2.6.13\spring-boot-starter-test-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-test\2.6.13\spring-boot-test-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-test-autoconfigure\2.6.13\spring-boot-test-autoconfigure-2.6.13.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\jayway\jsonpath\json-path\2.6.0\json-path-2.6.0.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\minidev\json-smart\2.4.8\json-smart-2.4.8.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\minidev\accessors-smart\2.4.8\accessors-smart-2.4.8.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\ow2\asm\asm\9.1\asm-9.1.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\assertj\assertj-core\3.21.0\assertj-core-3.21.0.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter\5.8.2\junit-jupiter-5.8.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-params\5.8.2\junit-jupiter-params-5.8.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-engine\5.8.2\junit-jupiter-engine-5.8.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\platform\junit-platform-engine\1.8.2\junit-platform-engine-1.8.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mockito\mockito-core\4.0.0\mockito-core-4.0.0.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\bytebuddy\byte-buddy\1.11.22\byte-buddy-1.11.22.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\bytebuddy\byte-buddy-agent\1.11.22\byte-buddy-agent-1.11.22.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\objenesis\objenesis\3.2\objenesis-3.2.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mockito\mockito-junit-jupiter\4.0.0\mockito-junit-jupiter-4.0.0.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-core\5.3.23\spring-core-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jcl\5.3.23\spring-jcl-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-test\5.3.23\spring-test-5.3.23.jar
+[DEBUG]  D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\xmlunit\xmlunit-core\2.8.4\xmlunit-core-2.8.4.jar
+[DEBUG] Source roots:
+[DEBUG]  D:\idea\smart-dormitory-backend\src\test\java
+[DEBUG]  D:\idea\smart-dormitory-backend\target\generated-test-sources\test-annotations
+[DEBUG] Command line options:
+[DEBUG] -d D:\idea\smart-dormitory-backend\target\test-classes -classpath D:\idea\smart-dormitory-backend\target\test-classes;D:\idea\smart-dormitory-backend\target\classes;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-web\2.6.13\spring-boot-starter-web-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter\2.6.13\spring-boot-starter-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot\2.6.13\spring-boot-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-logging\2.6.13\spring-boot-starter-logging-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-classic\1.2.11\logback-classic-1.2.11.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\ch\qos\logback\logback-core\1.2.11\logback-core-1.2.11.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-to-slf4j\2.17.2\log4j-to-slf4j-2.17.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\logging\log4j\log4j-api\2.17.2\log4j-api-2.17.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\jul-to-slf4j\1.7.36\jul-to-slf4j-1.7.36.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\annotation\jakarta.annotation-api\1.3.5\jakarta.annotation-api-1.3.5.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-json\2.6.13\spring-boot-starter-json-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.13.4\jackson-datatype-jdk8-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.13.4\jackson-datatype-jsr310-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.13.4\jackson-module-parameter-names-2.13.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-tomcat\2.6.13\spring-boot-starter-tomcat-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-core\9.0.68\tomcat-embed-core-9.0.68.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-el\9.0.68\tomcat-embed-el-9.0.68.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apache\tomcat\embed\tomcat-embed-websocket\9.0.68\tomcat-embed-websocket-9.0.68.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-web\5.3.23\spring-web-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-beans\5.3.23\spring-beans-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-webmvc\5.3.23\spring-webmvc-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-aop\5.3.23\spring-aop-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-context\5.3.23\spring-context-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-expression\5.3.23\spring-expression-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-starter\2.2.2\mybatis-spring-boot-starter-2.2.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-jdbc\2.6.13\spring-boot-starter-jdbc-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jdbc\5.3.23\spring-jdbc-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-tx\5.3.23\spring-tx-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\2.2.2\mybatis-spring-boot-autoconfigure-2.2.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis\3.5.9\mybatis-3.5.9.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mybatis\mybatis-spring\2.0.7\mybatis-spring-2.0.7.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-boot-starter\3.5.3\mybatis-plus-boot-starter-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus\3.5.3\mybatis-plus-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-extension\3.5.3\mybatis-plus-extension-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-core\3.5.3\mybatis-plus-core-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\baomidou\mybatis-plus-annotation\3.5.3\mybatis-plus-annotation-3.5.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\github\jsqlparser\jsqlparser\4.4\jsqlparser-4.4.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-autoconfigure\2.6.13\spring-boot-autoconfigure-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\mysql\mysql-connector-j\8.0.31\mysql-connector-j-8.0.31.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\projectlombok\lombok\1.18.24\lombok-1.18.24.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-starter-test\2.6.13\spring-boot-starter-test-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-test\2.6.13\spring-boot-test-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\boot\spring-boot-test-autoconfigure\2.6.13\spring-boot-test-autoconfigure-2.6.13.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\jayway\jsonpath\json-path\2.6.0\json-path-2.6.0.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\minidev\json-smart\2.4.8\json-smart-2.4.8.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\minidev\accessors-smart\2.4.8\accessors-smart-2.4.8.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\ow2\asm\asm\9.1\asm-9.1.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\assertj\assertj-core\3.21.0\assertj-core-3.21.0.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter\5.8.2\junit-jupiter-5.8.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-params\5.8.2\junit-jupiter-params-5.8.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\jupiter\junit-jupiter-engine\5.8.2\junit-jupiter-engine-5.8.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\junit\platform\junit-platform-engine\1.8.2\junit-platform-engine-1.8.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mockito\mockito-core\4.0.0\mockito-core-4.0.0.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\bytebuddy\byte-buddy\1.11.22\byte-buddy-1.11.22.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\net\bytebuddy\byte-buddy-agent\1.11.22\byte-buddy-agent-1.11.22.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\objenesis\objenesis\3.2\objenesis-3.2.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\mockito\mockito-junit-jupiter\4.0.0\mockito-junit-jupiter-4.0.0.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-core\5.3.23\spring-core-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-jcl\5.3.23\spring-jcl-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\springframework\spring-test\5.3.23\spring-test-5.3.23.jar;D:\maven-3.6.1\apache-maven-3.6.1\mvn_repo\org\xmlunit\xmlunit-core\2.8.4\xmlunit-core-2.8.4.jar; -sourcepath D:\idea\smart-dormitory-backend\src\test\java;D:\idea\smart-dormitory-backend\target\generated-test-sources\test-annotations; -s D:\idea\smart-dormitory-backend\target\generated-test-sources\test-annotations -g -nowarn -target 1.8 -source 1.8 -encoding UTF-8
+[DEBUG] incrementalBuildHelper#beforeRebuildExecution
+[INFO] Compiling 1 source file to D:\idea\smart-dormitory-backend\target\test-classes
+[DEBUG] incrementalBuildHelper#afterRebuildExecution
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.12.4:test (default-test) @ smart-dormitory-backend ---
+[DEBUG] Dependency collection stats: {ConflictMarker.analyzeTime=83200, ConflictMarker.markTime=26000, ConflictMarker.nodeCount=132, ConflictIdSorter.graphTime=34500, ConflictIdSorter.topsortTime=13500, ConflictIdSorter.conflictIdCount=27, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=323300, ConflictResolver.conflictItemCount=77, DefaultDependencyCollector.collectTime=66779200, DefaultDependencyCollector.transformTime=494800}
+[DEBUG] org.apache.maven.plugins:maven-surefire-plugin:jar:2.12.4:
+[DEBUG]    org.apache.maven:maven-plugin-api:jar:2.0.9:compile
+[DEBUG]    org.apache.maven.surefire:surefire-booter:jar:2.12.4:compile
+[DEBUG]       org.apache.maven.surefire:surefire-api:jar:2.12.4:compile
+[DEBUG]    org.apache.maven.surefire:maven-surefire-common:jar:2.12.4:compile
+[DEBUG]       org.apache.commons:commons-lang3:jar:3.1:compile
+[DEBUG]       org.apache.maven.shared:maven-common-artifact-filters:jar:1.3:compile
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:3.0.8:compile
+[DEBUG]    org.apache.maven:maven-artifact:jar:2.0.9:compile
+[DEBUG]    org.apache.maven:maven-project:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-settings:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-profile:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-model:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-artifact-manager:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-plugin-registry:jar:2.0.9:compile
+[DEBUG]       org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1:compile
+[DEBUG]          junit:junit:jar:3.8.1:test
+[DEBUG]    org.apache.maven:maven-core:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-plugin-parameter-documenter:jar:2.0.9:compile
+[DEBUG]       org.apache.maven.reporting:maven-reporting-api:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-repository-metadata:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-error-diagnostics:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-plugin-descriptor:jar:2.0.9:compile
+[DEBUG]       org.apache.maven:maven-monitor:jar:2.0.9:compile
+[DEBUG]       classworlds:classworlds:jar:1.1:compile
+[DEBUG]    org.apache.maven:maven-toolchain:jar:2.0.9:compile
+[DEBUG]    org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.1:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-surefire-plugin:2.12.4
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-surefire-plugin:2.12.4
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-surefire-plugin:2.12.4
+[DEBUG]   Included: org.apache.maven.plugins:maven-surefire-plugin:jar:2.12.4
+[DEBUG]   Included: org.apache.maven.surefire:surefire-booter:jar:2.12.4
+[DEBUG]   Included: org.apache.maven.surefire:surefire-api:jar:2.12.4
+[DEBUG]   Included: org.apache.maven.surefire:maven-surefire-common:jar:2.12.4
+[DEBUG]   Included: org.apache.commons:commons-lang3:jar:3.1
+[DEBUG]   Included: org.apache.maven.shared:maven-common-artifact-filters:jar:1.3
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.0.8
+[DEBUG]   Included: org.apache.maven.reporting:maven-reporting-api:jar:2.0.9
+[DEBUG]   Included: org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.1
+[DEBUG] Configuring mojo org.apache.maven.plugins:maven-surefire-plugin:2.12.4:test from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-surefire-plugin:2.12.4, parent: sun.misc.Launcher$AppClassLoader@5c647e05]
+[DEBUG] Configuring mojo 'org.apache.maven.plugins:maven-surefire-plugin:2.12.4:test' with basic configurator -->
+[DEBUG]   (s) basedir = D:\idea\smart-dormitory-backend
+[DEBUG]   (s) childDelegation = false
+[DEBUG]   (s) classesDirectory = D:\idea\smart-dormitory-backend\target\classes
+[DEBUG]   (s) disableXmlReport = false
+[DEBUG]   (s) enableAssertions = true
+[DEBUG]   (s) forkMode = once
+[DEBUG]   (s) junitArtifactName = junit:junit
+[DEBUG]   (s) localRepository =       id: local
+      url: file:///D:/maven-3.6.1/apache-maven-3.6.1/mvn_repo/
+   layout: default
+snapshots: [enabled => true, update => always]
+ releases: [enabled => true, update => always]
+
+[DEBUG]   (f) parallelMavenExecution = false
+[DEBUG]   (s) perCoreThreadCount = true
+[DEBUG]   (s) pluginArtifactMap = {org.apache.maven.plugins:maven-surefire-plugin=org.apache.maven.plugins:maven-surefire-plugin:maven-plugin:2.12.4:, org.apache.maven:maven-plugin-api=org.apache.maven:maven-plugin-api:jar:2.0.9:compile, org.apache.maven.surefire:surefire-booter=org.apache.maven.surefire:surefire-booter:jar:2.12.4:compile, org.apache.maven.surefire:surefire-api=org.apache.maven.surefire:surefire-api:jar:2.12.4:compile, org.apache.maven.surefire:maven-surefire-common=org.apache.maven.surefire:maven-surefire-common:jar:2.12.4:compile, org.apache.commons:commons-lang3=org.apache.commons:commons-lang3:jar:3.1:compile, org.apache.maven.shared:maven-common-artifact-filters=org.apache.maven.shared:maven-common-artifact-filters:jar:1.3:compile, org.codehaus.plexus:plexus-utils=org.codehaus.plexus:plexus-utils:jar:3.0.8:compile, org.apache.maven:maven-artifact=org.apache.maven:maven-artifact:jar:2.0.9:compile, org.apache.maven:maven-project=org.apache.maven:maven-project:jar:2.0.9:compile, org.apache.maven:maven-settings=org.apache.maven:maven-settings:jar:2.0.9:compile, org.apache.maven:maven-profile=org.apache.maven:maven-profile:jar:2.0.9:compile, org.apache.maven:maven-model=org.apache.maven:maven-model:jar:2.0.9:compile, org.apache.maven:maven-artifact-manager=org.apache.maven:maven-artifact-manager:jar:2.0.9:compile, org.apache.maven:maven-plugin-registry=org.apache.maven:maven-plugin-registry:jar:2.0.9:compile, org.codehaus.plexus:plexus-container-default=org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1:compile, org.apache.maven:maven-core=org.apache.maven:maven-core:jar:2.0.9:compile, org.apache.maven:maven-plugin-parameter-documenter=org.apache.maven:maven-plugin-parameter-documenter:jar:2.0.9:compile, org.apache.maven.reporting:maven-reporting-api=org.apache.maven.reporting:maven-reporting-api:jar:2.0.9:compile, org.apache.maven:maven-repository-metadata=org.apache.maven:maven-repository-metadata:jar:2.0.9:compile, org.apache.maven:maven-error-diagnostics=org.apache.maven:maven-error-diagnostics:jar:2.0.9:compile, org.apache.maven:maven-plugin-descriptor=org.apache.maven:maven-plugin-descriptor:jar:2.0.9:compile, org.apache.maven:maven-monitor=org.apache.maven:maven-monitor:jar:2.0.9:compile, classworlds:classworlds=classworlds:classworlds:jar:1.1:compile, org.apache.maven:maven-toolchain=org.apache.maven:maven-toolchain:jar:2.0.9:compile, org.apache.maven.plugin-tools:maven-plugin-annotations=org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.1:compile}
+[DEBUG]   (f) pluginDescriptor = Component Descriptor: role: 'org.apache.maven.plugin.Mojo', implementation: 'org.apache.maven.plugin.surefire.HelpMojo', role hint: 'org.apache.maven.plugins:maven-surefire-plugin:2.12.4:help'
+role: 'org.apache.maven.plugin.Mojo', implementation: 'org.apache.maven.plugin.surefire.SurefirePlugin', role hint: 'org.apache.maven.plugins:maven-surefire-plugin:2.12.4:test'
+---
+[DEBUG]   (s) printSummary = true
+[DEBUG]   (s) projectArtifactMap = {org.springframework.boot:spring-boot-starter-web=org.springframework.boot:spring-boot-starter-web:jar:2.6.13:compile, org.springframework.boot:spring-boot-starter=org.springframework.boot:spring-boot-starter:jar:2.6.13:compile, org.springframework.boot:spring-boot=org.springframework.boot:spring-boot:jar:2.6.13:compile, org.springframework.boot:spring-boot-starter-logging=org.springframework.boot:spring-boot-starter-logging:jar:2.6.13:compile, ch.qos.logback:logback-classic=ch.qos.logback:logback-classic:jar:1.2.11:compile, ch.qos.logback:logback-core=ch.qos.logback:logback-core:jar:1.2.11:compile, org.apache.logging.log4j:log4j-to-slf4j=org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile, org.apache.logging.log4j:log4j-api=org.apache.logging.log4j:log4j-api:jar:2.17.2:compile, org.slf4j:jul-to-slf4j=org.slf4j:jul-to-slf4j:jar:1.7.36:compile, jakarta.annotation:jakarta.annotation-api=jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile, org.yaml:snakeyaml=org.yaml:snakeyaml:jar:1.29:compile, org.springframework.boot:spring-boot-starter-json=org.springframework.boot:spring-boot-starter-json:jar:2.6.13:compile, com.fasterxml.jackson.core:jackson-databind=com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile, com.fasterxml.jackson.core:jackson-annotations=com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile, com.fasterxml.jackson.core:jackson-core=com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile, com.fasterxml.jackson.datatype:jackson-datatype-jdk8=com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile, com.fasterxml.jackson.datatype:jackson-datatype-jsr310=com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile, com.fasterxml.jackson.module:jackson-module-parameter-names=com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile, org.springframework.boot:spring-boot-starter-tomcat=org.springframework.boot:spring-boot-starter-tomcat:jar:2.6.13:compile, org.apache.tomcat.embed:tomcat-embed-core=org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.68:compile, org.apache.tomcat.embed:tomcat-embed-el=org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.68:compile, org.apache.tomcat.embed:tomcat-embed-websocket=org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.68:compile, org.springframework:spring-web=org.springframework:spring-web:jar:5.3.23:compile, org.springframework:spring-beans=org.springframework:spring-beans:jar:5.3.23:compile, org.springframework:spring-webmvc=org.springframework:spring-webmvc:jar:5.3.23:compile, org.springframework:spring-aop=org.springframework:spring-aop:jar:5.3.23:compile, org.springframework:spring-context=org.springframework:spring-context:jar:5.3.23:compile, org.springframework:spring-expression=org.springframework:spring-expression:jar:5.3.23:compile, org.mybatis.spring.boot:mybatis-spring-boot-starter=org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.2.2:compile, org.springframework.boot:spring-boot-starter-jdbc=org.springframework.boot:spring-boot-starter-jdbc:jar:2.6.13:compile, com.zaxxer:HikariCP=com.zaxxer:HikariCP:jar:4.0.3:compile, org.springframework:spring-jdbc=org.springframework:spring-jdbc:jar:5.3.23:compile, org.springframework:spring-tx=org.springframework:spring-tx:jar:5.3.23:compile, org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure=org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.2.2:compile, org.mybatis:mybatis=org.mybatis:mybatis:jar:3.5.9:compile, org.mybatis:mybatis-spring=org.mybatis:mybatis-spring:jar:2.0.7:compile, com.baomidou:mybatis-plus-boot-starter=com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile, com.baomidou:mybatis-plus=com.baomidou:mybatis-plus:jar:3.5.3:compile, com.baomidou:mybatis-plus-extension=com.baomidou:mybatis-plus-extension:jar:3.5.3:compile, com.baomidou:mybatis-plus-core=com.baomidou:mybatis-plus-core:jar:3.5.3:compile, com.baomidou:mybatis-plus-annotation=com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile, com.github.jsqlparser:jsqlparser=com.github.jsqlparser:jsqlparser:jar:4.4:compile, org.springframework.boot:spring-boot-autoconfigure=org.springframework.boot:spring-boot-autoconfigure:jar:2.6.13:compile, com.mysql:mysql-connector-j=com.mysql:mysql-connector-j:jar:8.0.31:runtime, org.projectlombok:lombok=org.projectlombok:lombok:jar:1.18.24:compile, org.springframework.boot:spring-boot-starter-test=org.springframework.boot:spring-boot-starter-test:jar:2.6.13:test, org.springframework.boot:spring-boot-test=org.springframework.boot:spring-boot-test:jar:2.6.13:test, org.springframework.boot:spring-boot-test-autoconfigure=org.springframework.boot:spring-boot-test-autoconfigure:jar:2.6.13:test, com.jayway.jsonpath:json-path=com.jayway.jsonpath:json-path:jar:2.6.0:test, net.minidev:json-smart=net.minidev:json-smart:jar:2.4.8:test, net.minidev:accessors-smart=net.minidev:accessors-smart:jar:2.4.8:test, org.ow2.asm:asm=org.ow2.asm:asm:jar:9.1:test, org.slf4j:slf4j-api=org.slf4j:slf4j-api:jar:1.7.36:compile, jakarta.xml.bind:jakarta.xml.bind-api=jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:test, jakarta.activation:jakarta.activation-api=jakarta.activation:jakarta.activation-api:jar:1.2.2:test, org.assertj:assertj-core=org.assertj:assertj-core:jar:3.21.0:test, org.hamcrest:hamcrest=org.hamcrest:hamcrest:jar:2.2:test, org.junit.jupiter:junit-jupiter=org.junit.jupiter:junit-jupiter:jar:5.8.2:test, org.junit.jupiter:junit-jupiter-api=org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test, org.opentest4j:opentest4j=org.opentest4j:opentest4j:jar:1.2.0:test, org.junit.platform:junit-platform-commons=org.junit.platform:junit-platform-commons:jar:1.8.2:test, org.apiguardian:apiguardian-api=org.apiguardian:apiguardian-api:jar:1.1.2:test, org.junit.jupiter:junit-jupiter-params=org.junit.jupiter:junit-jupiter-params:jar:5.8.2:test, org.junit.jupiter:junit-jupiter-engine=org.junit.jupiter:junit-jupiter-engine:jar:5.8.2:test, org.junit.platform:junit-platform-engine=org.junit.platform:junit-platform-engine:jar:1.8.2:test, org.mockito:mockito-core=org.mockito:mockito-core:jar:4.0.0:test, net.bytebuddy:byte-buddy=net.bytebuddy:byte-buddy:jar:1.11.22:test, net.bytebuddy:byte-buddy-agent=net.bytebuddy:byte-buddy-agent:jar:1.11.22:test, org.objenesis:objenesis=org.objenesis:objenesis:jar:3.2:test, org.mockito:mockito-junit-jupiter=org.mockito:mockito-junit-jupiter:jar:4.0.0:test, org.skyscreamer:jsonassert=org.skyscreamer:jsonassert:jar:1.5.1:test, com.vaadin.external.google:android-json=com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test, org.springframework:spring-core=org.springframework:spring-core:jar:5.3.23:compile, org.springframework:spring-jcl=org.springframework:spring-jcl:jar:5.3.23:compile, org.springframework:spring-test=org.springframework:spring-test:jar:5.3.23:test, org.xmlunit:xmlunit-core=org.xmlunit:xmlunit-core:jar:2.8.4:test}
+[DEBUG]   (s) redirectTestOutputToFile = false
+[DEBUG]   (s) remoteRepositories = [      id: alimaven
+      url: http://maven.aliyun.com/nexus/content/groups/public/
+   layout: default
+snapshots: [enabled => false, update => daily]
+ releases: [enabled => true, update => never]
+]
+[DEBUG]   (s) reportFormat = brief
+[DEBUG]   (s) reportsDirectory = D:\idea\smart-dormitory-backend\target\surefire-reports
+[DEBUG]   (s) runOrder = filesystem
+[DEBUG]   (s) skip = false
+[DEBUG]   (s) skipTests = true
+[DEBUG]   (s) testClassesDirectory = D:\idea\smart-dormitory-backend\target\test-classes
+[DEBUG]   (s) testFailureIgnore = false
+[DEBUG]   (s) testNGArtifactName = org.testng:testng
+[DEBUG]   (s) testSourceDirectory = D:\idea\smart-dormitory-backend\src\test\java
+[DEBUG]   (s) trimStackTrace = true
+[DEBUG]   (s) useFile = true
+[DEBUG]   (s) useManifestOnlyJar = true
+[DEBUG]   (s) useSystemClassLoader = true
+[DEBUG]   (s) useUnlimitedThreads = false
+[DEBUG]   (s) workingDirectory = D:\idea\smart-dormitory-backend
+[DEBUG]   (s) project = MavenProject: com.example:smart-dormitory-backend:0.0.1-SNAPSHOT @ D:\idea\smart-dormitory-backend\pom.xml
+[DEBUG]   (s) session = org.apache.maven.execution.MavenSession@6979efad
+[DEBUG] -- end configuration --
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- maven-jar-plugin:2.4:jar (default-jar) @ smart-dormitory-backend ---
+[DEBUG] Dependency collection stats: {ConflictMarker.analyzeTime=48900, ConflictMarker.markTime=16800, ConflictMarker.nodeCount=74, ConflictIdSorter.graphTime=16300, ConflictIdSorter.topsortTime=13500, ConflictIdSorter.conflictIdCount=28, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=164500, ConflictResolver.conflictItemCount=70, DefaultDependencyCollector.collectTime=9242400, DefaultDependencyCollector.transformTime=273300}
+[DEBUG] org.apache.maven.plugins:maven-jar-plugin:jar:2.4:
+[DEBUG]    org.apache.maven:maven-plugin-api:jar:2.0.6:compile
+[DEBUG]    org.apache.maven:maven-project:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-settings:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-profile:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-artifact-manager:jar:2.0.6:compile
+[DEBUG]          org.apache.maven:maven-repository-metadata:jar:2.0.6:compile
+[DEBUG]       org.apache.maven:maven-plugin-registry:jar:2.0.6:compile
+[DEBUG]       org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1:compile
+[DEBUG]          junit:junit:jar:3.8.1:compile
+[DEBUG]          classworlds:classworlds:jar:1.1-alpha-2:compile
+[DEBUG]    org.apache.maven:maven-model:jar:2.0.6:runtime
+[DEBUG]    org.apache.maven:maven-artifact:jar:2.0.6:compile
+[DEBUG]    org.apache.maven:maven-archiver:jar:2.5:compile
+[DEBUG]       org.apache.maven:maven-core:jar:2.0.6:compile
+[DEBUG]          org.apache.maven:maven-plugin-parameter-documenter:jar:2.0.6:compile
+[DEBUG]          org.apache.maven.reporting:maven-reporting-api:jar:2.0.6:compile
+[DEBUG]             org.apache.maven.doxia:doxia-sink-api:jar:1.0-alpha-7:compile
+[DEBUG]          org.apache.maven:maven-error-diagnostics:jar:2.0.6:compile
+[DEBUG]          commons-cli:commons-cli:jar:1.0:compile
+[DEBUG]          org.apache.maven:maven-plugin-descriptor:jar:2.0.6:compile
+[DEBUG]          org.codehaus.plexus:plexus-interactivity-api:jar:1.0-alpha-4:compile
+[DEBUG]          org.apache.maven:maven-monitor:jar:2.0.6:compile
+[DEBUG]       org.codehaus.plexus:plexus-interpolation:jar:1.15:compile
+[DEBUG]    org.codehaus.plexus:plexus-archiver:jar:2.1:compile
+[DEBUG]       org.codehaus.plexus:plexus-io:jar:2.0.2:compile
+[DEBUG]    commons-lang:commons-lang:jar:2.1:compile
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:3.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-jar-plugin:2.4
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-jar-plugin:2.4
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-jar-plugin:2.4
+[DEBUG]   Included: org.apache.maven.plugins:maven-jar-plugin:jar:2.4
+[DEBUG]   Included: junit:junit:jar:3.8.1
+[DEBUG]   Included: org.apache.maven:maven-archiver:jar:2.5
+[DEBUG]   Included: org.apache.maven.reporting:maven-reporting-api:jar:2.0.6
+[DEBUG]   Included: org.apache.maven.doxia:doxia-sink-api:jar:1.0-alpha-7
+[DEBUG]   Included: commons-cli:commons-cli:jar:1.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-interactivity-api:jar:1.0-alpha-4
+[DEBUG]   Included: org.codehaus.plexus:plexus-interpolation:jar:1.15
+[DEBUG]   Included: org.codehaus.plexus:plexus-archiver:jar:2.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-io:jar:2.0.2
+[DEBUG]   Included: commons-lang:commons-lang:jar:2.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.0
+[DEBUG] Configuring mojo org.apache.maven.plugins:maven-jar-plugin:2.4:jar from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-jar-plugin:2.4, parent: sun.misc.Launcher$AppClassLoader@5c647e05]
+[DEBUG] Configuring mojo 'org.apache.maven.plugins:maven-jar-plugin:2.4:jar' with basic configurator -->
+[DEBUG]   (f) classesDirectory = D:\idea\smart-dormitory-backend\target\classes
+[DEBUG]   (f) defaultManifestFile = D:\idea\smart-dormitory-backend\target\classes\META-INF\MANIFEST.MF
+[DEBUG]   (f) finalName = smart-dormitory-backend-0.0.1-SNAPSHOT
+[DEBUG]   (f) forceCreation = false
+[DEBUG]   (f) outputDirectory = D:\idea\smart-dormitory-backend\target
+[DEBUG]   (f) project = MavenProject: com.example:smart-dormitory-backend:0.0.1-SNAPSHOT @ D:\idea\smart-dormitory-backend\pom.xml
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@6979efad
+[DEBUG]   (f) skipIfEmpty = false
+[DEBUG]   (f) useDefaultManifestFile = false
+[DEBUG] -- end configuration --
+[DEBUG] isUp2date: false (Destination D:\idea\smart-dormitory-backend\target\smart-dormitory-backend-0.0.1-SNAPSHOT.jar not found.)
+[INFO] Building jar: D:\idea\smart-dormitory-backend\target\smart-dormitory-backend-0.0.1-SNAPSHOT.jar
+[DEBUG] adding directory META-INF/
+[DEBUG] adding entry META-INF/MANIFEST.MF
+[DEBUG] adding directory com/
+[DEBUG] adding directory com/example/
+[DEBUG] adding directory com/example/smartdormitorybackend/
+[DEBUG] adding directory com/example/smartdormitorybackend/controller/
+[DEBUG] adding directory com/example/smartdormitorybackend/demos/
+[DEBUG] adding directory com/example/smartdormitorybackend/demos/web/
+[DEBUG] adding directory com/example/smartdormitorybackend/dormitory/
+[DEBUG] adding directory com/example/smartdormitorybackend/dormitory/dTO/
+[DEBUG] adding directory com/example/smartdormitorybackend/dormitory/mapper/
+[DEBUG] adding directory com/example/smartdormitorybackend/dormitory/service/
+[DEBUG] adding directory com/example/smartdormitorybackend/dormitory/service/Impl/
+[DEBUG] adding directory com/example/smartdormitorybackend/dormitory/utils/
+[DEBUG] adding directory com/example/smartdormitorybackend/Entity/
+[DEBUG] adding directory static/
+[DEBUG] adding entry application-prod.yml
+[DEBUG] adding entry application.properties
+[DEBUG] adding entry application.yml
+[DEBUG] adding entry com/example/smartdormitorybackend/controller/AuthController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/controller/DeviceLibraryController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/controller/DormitoryController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/controller/FeedbackController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/controller/OperationLogController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/controller/RepairController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/controller/ViolationDeviceController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/demos/web/BasicController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/demos/web/PathVariableController.class
+[DEBUG] adding entry com/example/smartdormitorybackend/demos/web/User.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/config.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/DormitoryApplication.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/dTO/AdminLoginDTO.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/dTO/AssignDTO.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/dTO/CompleteDTO.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/dTO/LoginDTO.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/AlertRecordMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/DeviceLibraryMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/DormitoryMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/ElectricityBillMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/FeedbackMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/OperationLogMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/RepairMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/UserMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/ViolationDeviceMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/mapper/WorkerMapper.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/service/DormitoryService.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/service/Impl/DormitoryServiceImpl.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/service/Impl/OperationLogServiceImpl.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/service/Impl/RepairServiceImpl.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/service/OperationLogService.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/service/RepairService.class
+[DEBUG] adding entry com/example/smartdormitorybackend/dormitory/utils/Result.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/AlertRecord.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/DeviceLibrary.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/Dormitory.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/ElectricityBill.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/Feedback.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/OperationLog.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/Repair.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/User.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/ViolationDevice.class
+[DEBUG] adding entry com/example/smartdormitorybackend/Entity/Worker.class
+[DEBUG] adding entry com/example/smartdormitorybackend/SmartDormitoryBackendApplication.class
+[DEBUG] adding entry mapper.xml
+[DEBUG] adding entry static/index.html
+[DEBUG] adding entry static/pom.xml
+[DEBUG] adding directory META-INF/maven/
+[DEBUG] adding directory META-INF/maven/com.example/
+[DEBUG] adding directory META-INF/maven/com.example/smart-dormitory-backend/
+[DEBUG] adding entry META-INF/maven/com.example/smart-dormitory-backend/pom.xml
+[DEBUG] adding entry META-INF/maven/com.example/smart-dormitory-backend/pom.properties
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:2.6.13:repackage (repackage) @ smart-dormitory-backend ---
+[DEBUG] Dependency collection stats: {ConflictMarker.analyzeTime=128800, ConflictMarker.markTime=36400, ConflictMarker.nodeCount=209, ConflictIdSorter.graphTime=34900, ConflictIdSorter.topsortTime=36700, ConflictIdSorter.conflictIdCount=70, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=877000, ConflictResolver.conflictItemCount=138, DefaultDependencyCollector.collectTime=165974900, DefaultDependencyCollector.transformTime=1145800}
+[DEBUG] org.springframework.boot:spring-boot-maven-plugin:jar:2.6.13:
+[DEBUG]    org.springframework.boot:spring-boot-buildpack-platform:jar:2.6.13:runtime
+[DEBUG]       com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:runtime
+[DEBUG]          com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:runtime
+[DEBUG]          com.fasterxml.jackson.core:jackson-core:jar:2.13.4:runtime
+[DEBUG]       com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:runtime
+[DEBUG]       net.java.dev.jna:jna-platform:jar:5.7.0:runtime
+[DEBUG]          net.java.dev.jna:jna:jar:5.7.0:runtime
+[DEBUG]       org.apache.commons:commons-compress:jar:1.21:runtime
+[DEBUG]       org.apache.httpcomponents:httpclient:jar:4.5.13:runtime
+[DEBUG]          org.apache.httpcomponents:httpcore:jar:4.4.13:runtime
+[DEBUG]          commons-codec:commons-codec:jar:1.11:compile
+[DEBUG]       org.springframework:spring-core:jar:5.3.23:runtime
+[DEBUG]          org.springframework:spring-jcl:jar:5.3.23:runtime
+[DEBUG]       org.tomlj:tomlj:jar:1.0.0:runtime
+[DEBUG]          org.antlr:antlr4-runtime:jar:4.7.2:runtime
+[DEBUG]          com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[DEBUG]    org.springframework.boot:spring-boot-loader-tools:jar:2.6.13:runtime
+[DEBUG]    org.apache.maven.shared:maven-common-artifact-filters:jar:3.2.0:runtime
+[DEBUG]       org.apache.maven:maven-artifact:jar:3.1.1:compile
+[DEBUG]       org.apache.maven:maven-model:jar:3.1.1:compile
+[DEBUG]       org.apache.maven:maven-core:jar:3.1.1:compile
+[DEBUG]          org.apache.maven:maven-settings:jar:3.1.1:compile
+[DEBUG]          org.apache.maven:maven-settings-builder:jar:3.1.1:compile
+[DEBUG]          org.apache.maven:maven-repository-metadata:jar:3.1.1:compile
+[DEBUG]          org.apache.maven:maven-model-builder:jar:3.1.1:compile
+[DEBUG]          org.apache.maven:maven-aether-provider:jar:3.1.1:compile
+[DEBUG]             org.eclipse.aether:aether-spi:jar:0.9.0.M2:compile
+[DEBUG]          org.eclipse.aether:aether-impl:jar:0.9.0.M2:compile
+[DEBUG]          org.codehaus.plexus:plexus-interpolation:jar:1.19:compile
+[DEBUG]          org.codehaus.plexus:plexus-component-annotations:jar:1.5.5:compile
+[DEBUG]          org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3:compile
+[DEBUG]             org.sonatype.plexus:plexus-cipher:jar:1.4:compile
+[DEBUG]       commons-io:commons-io:jar:2.6:compile
+[DEBUG]       org.eclipse.aether:aether-api:jar:0.9.0.M2:compile
+[DEBUG]       org.eclipse.aether:aether-util:jar:0.9.0.M2:compile
+[DEBUG]       org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.0.0.M5:compile
+[DEBUG]          org.sonatype.sisu:sisu-guice:jar:no_aop:3.1.0:compile
+[DEBUG]             aopalliance:aopalliance:jar:1.0:compile
+[DEBUG]          org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.0.0.M5:compile
+[DEBUG]       org.apache.maven.shared:maven-shared-utils:jar:3.3.3:runtime
+[DEBUG]    org.apache.maven:maven-plugin-api:jar:3.6.3:runtime
+[DEBUG]       org.codehaus.plexus:plexus-utils:jar:3.2.1:compile
+[DEBUG]       org.codehaus.plexus:plexus-classworlds:jar:2.6.0:compile
+[DEBUG]    org.sonatype.plexus:plexus-build-api:jar:0.0.7:runtime
+[DEBUG]    org.apache.maven.plugins:maven-shade-plugin:jar:3.2.4:compile
+[DEBUG]       org.apache.maven.shared:maven-artifact-transfer:jar:0.12.0:compile
+[DEBUG]          org.slf4j:slf4j-api:jar:1.7.5:compile
+[DEBUG]       org.ow2.asm:asm:jar:8.0:compile
+[DEBUG]       org.ow2.asm:asm-commons:jar:8.0:compile
+[DEBUG]          org.ow2.asm:asm-tree:jar:8.0:compile
+[DEBUG]          org.ow2.asm:asm-analysis:jar:8.0:compile
+[DEBUG]       org.jdom:jdom2:jar:2.0.6:compile
+[DEBUG]       org.apache.maven.shared:maven-dependency-tree:jar:3.0.1:compile
+[DEBUG]       org.vafer:jdependency:jar:2.4.0:compile
+[DEBUG]          org.ow2.asm:asm-util:jar:8.0:compile
+[DEBUG]       com.google.guava:guava:jar:28.2-android:compile
+[DEBUG]          com.google.guava:failureaccess:jar:1.0.1:compile
+[DEBUG]          com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[DEBUG]          org.checkerframework:checker-compat-qual:jar:2.5.5:compile
+[DEBUG]          com.google.errorprone:error_prone_annotations:jar:2.3.4:compile
+[DEBUG]          com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[DEBUG]       org.apache.commons:commons-lang3:jar:3.7:compile
+[DEBUG] Created new class realm plugin>org.springframework.boot:spring-boot-maven-plugin:2.6.13
+[DEBUG] Importing foreign packages into class realm plugin>org.springframework.boot:spring-boot-maven-plugin:2.6.13
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.springframework.boot:spring-boot-maven-plugin:2.6.13
+[DEBUG]   Included: org.springframework.boot:spring-boot-maven-plugin:jar:2.6.13
+[DEBUG]   Included: org.springframework.boot:spring-boot-buildpack-platform:jar:2.6.13
+[DEBUG]   Included: com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2
+[DEBUG]   Included: com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4
+[DEBUG]   Included: com.fasterxml.jackson.core:jackson-core:jar:2.13.4
+[DEBUG]   Included: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4
+[DEBUG]   Included: net.java.dev.jna:jna-platform:jar:5.7.0
+[DEBUG]   Included: net.java.dev.jna:jna:jar:5.7.0
+[DEBUG]   Included: org.apache.commons:commons-compress:jar:1.21
+[DEBUG]   Included: org.apache.httpcomponents:httpclient:jar:4.5.13
+[DEBUG]   Included: org.apache.httpcomponents:httpcore:jar:4.4.13
+[DEBUG]   Included: commons-codec:commons-codec:jar:1.11
+[DEBUG]   Included: org.springframework:spring-core:jar:5.3.23
+[DEBUG]   Included: org.springframework:spring-jcl:jar:5.3.23
+[DEBUG]   Included: org.tomlj:tomlj:jar:1.0.0
+[DEBUG]   Included: org.antlr:antlr4-runtime:jar:4.7.2
+[DEBUG]   Included: com.google.code.findbugs:jsr305:jar:3.0.2
+[DEBUG]   Included: org.springframework.boot:spring-boot-loader-tools:jar:2.6.13
+[DEBUG]   Included: org.apache.maven.shared:maven-common-artifact-filters:jar:3.2.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-interpolation:jar:1.19
+[DEBUG]   Included: org.codehaus.plexus:plexus-component-annotations:jar:1.5.5
+[DEBUG]   Included: org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3
+[DEBUG]   Included: org.sonatype.plexus:plexus-cipher:jar:1.4
+[DEBUG]   Included: commons-io:commons-io:jar:2.6
+[DEBUG]   Included: org.eclipse.aether:aether-util:jar:0.9.0.M2
+[DEBUG]   Included: org.sonatype.sisu:sisu-guice:jar:no_aop:3.1.0
+[DEBUG]   Included: aopalliance:aopalliance:jar:1.0
+[DEBUG]   Included: org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.0.0.M5
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-utils:jar:3.3.3
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.2.1
+[DEBUG]   Included: org.sonatype.plexus:plexus-build-api:jar:0.0.7
+[DEBUG]   Included: org.apache.maven.plugins:maven-shade-plugin:jar:3.2.4
+[DEBUG]   Included: org.apache.maven.shared:maven-artifact-transfer:jar:0.12.0
+[DEBUG]   Included: org.ow2.asm:asm:jar:8.0
+[DEBUG]   Included: org.ow2.asm:asm-commons:jar:8.0
+[DEBUG]   Included: org.ow2.asm:asm-tree:jar:8.0
+[DEBUG]   Included: org.ow2.asm:asm-analysis:jar:8.0
+[DEBUG]   Included: org.jdom:jdom2:jar:2.0.6
+[DEBUG]   Included: org.apache.maven.shared:maven-dependency-tree:jar:3.0.1
+[DEBUG]   Included: org.vafer:jdependency:jar:2.4.0
+[DEBUG]   Included: org.ow2.asm:asm-util:jar:8.0
+[DEBUG]   Included: com.google.guava:guava:jar:28.2-android
+[DEBUG]   Included: com.google.guava:failureaccess:jar:1.0.1
+[DEBUG]   Included: com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava
+[DEBUG]   Included: org.checkerframework:checker-compat-qual:jar:2.5.5
+[DEBUG]   Included: com.google.errorprone:error_prone_annotations:jar:2.3.4
+[DEBUG]   Included: com.google.j2objc:j2objc-annotations:jar:1.3
+[DEBUG]   Included: org.apache.commons:commons-lang3:jar:3.7
+[DEBUG] Configuring mojo org.springframework.boot:spring-boot-maven-plugin:2.6.13:repackage from plugin realm ClassRealm[plugin>org.springframework.boot:spring-boot-maven-plugin:2.6.13, parent: sun.misc.Launcher$AppClassLoader@5c647e05]
+[DEBUG] Configuring mojo 'org.springframework.boot:spring-boot-maven-plugin:2.6.13:repackage' with basic configurator -->
+[DEBUG]   (f) attach = true
+[DEBUG]   (f) excludeDevtools = true
+[DEBUG]   (f) excludes = []
+[DEBUG]   (f) executable = false
+[DEBUG]   (f) finalName = smart-dormitory-backend-0.0.1-SNAPSHOT
+[DEBUG]   (f) includeSystemScope = false
+[DEBUG]   (f) includes = []
+[DEBUG]   (f) mainClass = com.example.smartdormitorybackend.SmartDormitoryBackendApplication
+[DEBUG]   (f) outputDirectory = D:\idea\smart-dormitory-backend\target
+[DEBUG]   (f) project = MavenProject: com.example:smart-dormitory-backend:0.0.1-SNAPSHOT @ D:\idea\smart-dormitory-backend\pom.xml
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@6979efad
+[DEBUG]   (f) skip = true
+[DEBUG] -- end configuration --
+[DEBUG] skipping repackaging as per configuration.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.816 s
+[INFO] Finished at: 2026-04-07T17:09:52+08:00
+[INFO] ------------------------------------------------------------------------
